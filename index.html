@@ -1,0 +1,2282 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#143d3b">
+<title>CSE40419 工程师与社会 · 双语选择题</title>
+<style>
+:root{--ink:#173b38;--green:#215a50;--accent:#b74b29;--paper:#f4f3ed;--line:#d6d9cf;--muted:#566961;--white:#fffefa;--mono:"SFMono-Regular",Consolas,monospace;--sans:"Inter","Microsoft YaHei","PingFang SC",sans-serif;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans)}button,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b75a32;outline-offset:3px}.wrap{max-width:1160px;margin:auto;padding:0 38px}.mast{background:#fafaf5;border-bottom:1px solid var(--line)}.bar,.brand,.language{display:flex;align-items:center}.bar{justify-content:space-between;min-height:55px}.brand{gap:11px}.brand b,.part,.count,.progressline b,.pos,#railMode,footer span:first-child{font-family:var(--mono)}.brand b{letter-spacing:.045em;font-size:17px}.mark{display:flex;gap:3px;width:26px;height:23px;align-items:flex-end;transform:skew(-18deg)}.mark i{width:5px;background:var(--green);height:57%}.mark i:nth-child(2){height:96%}.mark i:nth-child(3){height:75%;background:var(--accent)}.mast-text{border-left:1px solid var(--line);padding-left:12px;font-size:13px;color:var(--muted)}.language{gap:8px;font-size:12px;color:var(--muted)}select{border:1px solid var(--line);border-radius:4px;background:var(--white);padding:4px 7px;font-size:13px}
+.hero{background:#143d3b;color:#f9f7eb;overflow:hidden}.hero-inner{position:relative;min-height:161px;display:flex;align-items:center}.hero-inner>div{position:relative;z-index:1}.hero h1{letter-spacing:.055em;font-size:clamp(32px,4.2vw,51px);line-height:1.16;margin:0}.hero p{margin:6px 0 0;color:#dbd9af;font:italic 25px/1.2 var(--serif)}#bridge{position:absolute;inset:0 0 0 auto;height:100%;width:54%;pointer-events:none}
+.packs{display:grid;grid-template-columns:1fr 1fr;margin:22px 0 20px;border:1px solid var(--line);background:var(--white);border-radius:6px;overflow:hidden}.packs a{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 17px;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent}.packs a+a{border-left:1px solid var(--line)}.packs a:hover{background:#f1f4ec}.packs a[aria-current=true]{border-bottom-color:var(--green);background:#e8eee5;color:var(--ink)}.part{font-size:11px;font-weight:700;letter-spacing:.07em;color:var(--green)}.count{margin-left:auto;font-size:12px;white-space:nowrap}.packs strong{font-size:15px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 285px;align-items:start;gap:20px}.sheet,.rail{border:1px solid var(--line);border-radius:6px;background:var(--white)}.sheet{padding:25px 29px 21px;min-width:0}.rail{padding:21px 19px;background:#f9faf3}.topline,.rail-title,.question-actions,.rail-tools,.dialog-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}.topline{flex-wrap:wrap;gap:4px 10px}.topic{font-size:12px;font-weight:700;color:var(--green)}.pos{font-size:12px;letter-spacing:.05em;color:var(--accent);font-weight:700}.prompt{margin:16px 0 17px}.prompt h2{font-size:clamp(20px,2.1vw,25px);letter-spacing:-.015em;line-height:1.48;margin:0;font-weight:700}.english{font-family:var(--serif);color:#495c55;font-size:16px;line-height:1.38}.prompt .english{margin:6px 0 0;font-size:17px}.options{margin:0;padding:0;border:0;display:grid;gap:8px;min-width:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}.option{position:relative;display:flex;align-items:center;gap:12px;padding:10px 13px;border:1px solid #cbd3ca;border-radius:5px;background:var(--white);cursor:pointer;min-width:0}.option:hover:has(input:enabled){border-color:var(--green);background:#f4f7ef}.option:has(input:checked){background:#eff4e9;border-color:var(--green)}.option:has(input:focus-visible){outline:3px solid #b75a32;outline-offset:2px}.option:has(input:disabled){cursor:default}.letter{display:grid;place-items:center;min-width:28px;height:28px;font:600 13px var(--mono);border:1px solid #cdd5c9;border-radius:3px;color:var(--green)}.option .english{display:block;font-size:15px}.option .zh{display:block}.option.correct{background:#e9f2e4;border-color:#72a185}.option.incorrect{background:#faf0e9;border-color:#bc795b}.option.correct .letter{background:#23604c;color:white;border-color:transparent}.option.incorrect .letter{background:#a7472b;color:white;border-color:transparent}.flag{margin-left:auto;white-space:nowrap;font-size:12px;font-weight:700}.incorrect .flag{color:#983a22}.question-actions{margin-top:18px;flex-wrap:wrap}.primary,.light,dialog button{min-height:40px;padding:8px 15px;border-radius:4px;font-weight:700;font-size:14px}.primary{background:var(--ink);color:#fff;border:1px solid var(--ink)}.primary:hover:enabled{background:var(--green)}.primary:disabled{background:#dce3d8;color:#637266;border-color:#d6ddd3}.light{background:transparent;border:1px solid var(--line)}.light:disabled{opacity:.4}.feedback{border-left:3px solid var(--green);margin:16px 0 0;background:#f0f4eb;padding:12px 15px}.feedback.bad{border-color:var(--accent);background:#faf1e9}.feedback b{display:block}.feedback p{margin:5px 0}.source,.small{font-size:12px}.source{color:var(--muted);display:block;margin-top:8px}.muted{color:var(--muted)}.rail-title h2,dialog h2{margin:0;font-size:19px}.rail-title span{color:var(--muted);font-size:11px}.progressline{display:flex;gap:9px;align-items:baseline;margin-top:12px}.progressline b{font-size:30px;line-height:1.35;letter-spacing:-.055em}.progressline small{color:var(--muted)}.meter{height:4px;background:#dfe5d9;margin:9px 0 18px}.meter>div{height:100%;background:var(--green);transition:width .2s}.map{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.map button{display:grid;place-items:center;padding:0;min-height:30px;font:12px var(--mono);color:#4b5c52;border:1px solid var(--line);border-radius:3px;background:#fffefa}.map button.ok,.legend .yes{background:#ddebdc;color:#235d44}.map button.wrong,.legend .no{background:#f3e1d6;color:#98442b}.map button[aria-current=true]{outline:2px solid var(--ink);outline-offset:0;font-weight:bold}.legend{display:flex;gap:12px;color:var(--muted);font-size:11px;margin:13px 0 20px}.legend span{display:inline-flex;align-items:center;gap:4px}.legend i{display:grid;place-items:center;width:13px;height:13px;font:normal 10px var(--mono);border:1px solid var(--line);border-radius:2px}.rail-tools{border-top:1px solid var(--line);padding-top:13px;flex-wrap:wrap}.rail-tools button{border:0;background:transparent;padding:4px 0;color:var(--green);font-weight:700;font-size:13px}.rail-tools button:disabled{color:#727c70}.small{margin:10px 0 0}.summary h2{font-size:25px;margin:8px 0}.summary .big{font:700 48px var(--mono);color:var(--green);margin:12px 0 2px}.statslist{margin:16px 0 20px;padding:0;list-style:none}.statslist li{display:flex;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}.statslist span:last-child{font-family:var(--mono);white-space:nowrap}.result-actions{display:flex;gap:8px;flex-wrap:wrap}footer{display:flex;justify-content:space-between;gap:15px;margin:22px 0 16px;padding-top:11px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}dialog{background:var(--white);color:var(--ink);max-width:min(390px,90vw);border:1px solid var(--line);border-radius:6px;padding:20px}dialog::backdrop{background:#11252273}body[data-lang=zh] .local-en,body[data-lang=en] .local-zh{display:none}.prompt h2.en-heading{color:var(--ink);font:700 25px/1.35 var(--serif)}.options:disabled .option{cursor:default}
+@media(max-width:850px){.wrap{padding:0 20px}.work{grid-template-columns:minmax(0,1fr) 235px;gap:14px}.rail{padding:16px 12px}.sheet{padding:20px}.packs a{gap:8px}.map{gap:4px}}
+@media(max-width:680px){.wrap{padding:0 14px}.bar{min-height:48px}.mast-text{display:none}.hero-inner{min-height:112px}.hero h1{font-size:30px}.hero p{font-size:18px}#bridge{width:47%;opacity:.74}.packs{margin:13px 0;gap:0}.packs a{display:grid;grid-template-columns:1fr auto;align-content:center;min-height:66px;padding:8px 10px;gap:1px 4px}.packs strong{font-size:13px;grid-row:2;grid-column:1/-1}.part,.count{font-size:10px}.count{grid-column:2;grid-row:1}.work{grid-template-columns:1fr}.sheet,.rail{padding:17px 14px}.prompt h2{font-size:21px}.topic{font-size:11px}.prompt .english{font-size:16px}.option{padding:9px;gap:8px}.rail{margin-top:0}.map{grid-template-columns:repeat(7,1fr)}.map button{min-height:34px}.flag{white-space:normal;min-width:1em}.rail-tools{justify-content:flex-start;gap:20px}.hero-inner>div{max-width:65%}footer{flex-wrap:wrap;gap:4px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>CSE40419</b><span class="mast-text">课程练习</span></div><label class="language">题目语言 <select id="language" aria-label="题目语言"><option value="both">中英对照</option><option value="zh">仅中文</option><option value="en">English only</option></select></label></div></header>
+<main>
+<div class="hero"><div class="wrap hero-inner"><div><h1>工程师与社会</h1><p lang="en">Engineers in Society</p></div><canvas id="bridge" aria-hidden="true"></canvas></div></div>
+<div class="wrap">
+<nav class="packs" aria-label="选择练习卷"><a id="set0" href="#part-1"><span class="part">PART 1</span><strong>工程实务与社会</strong><span class="count">35 题</span></a><a id="set1" href="#part-2"><span class="part">PART 2</span><strong>工程法律与争议解决</strong><span class="count">35 题</span></a></nav>
+<div class="work">
+<section class="sheet" aria-label="答题区"><div id="quiz"></div></section>
+<aside class="rail" aria-label="本卷进度与导航">
+<div class="rail-title"><h2>答题卡</h2><span id="railMode"></span></div>
+<div class="progressline"><b id="progressNum"></b><small id="progressCaption"></small></div><div class="meter"><div id="meterFill"></div></div>
+<div id="map" class="map" role="group" aria-label="跳转至题目"></div>
+<div class="legend"><span><i class="open"></i>未答</span><span><i class="yes">✓</i>正确</span><span><i class="no">×</i>错误</span></div>
+<div class="rail-tools"><button id="reviewBtn" type="button"></button><button id="scoreBtn" type="button">本卷成绩 <span aria-hidden="true">↗</span></button></div>
+<p id="storageNote" class="small muted"></p>
+</aside></div>
+<footer><span>CSE40419</span><span id="sourceName"></span></footer>
+</div></main>
+<dialog id="resetDialog"><h2>重新练习本卷？</h2><p>本卷答题记录将清空。另一套练习的进度会保留。</p><div class="dialog-actions"><button id="cancelReset" class="light">取消</button><button id="confirmReset" class="primary">重新开始</button></div></dialog>
+<script id="question-data" type="application/json">
+[
+  [
+    {
+      "topic": "职业伦理 / Professional ethics",
+      "pages": "6–8",
+      "zh": "团队获邀设计一座超出负责人经验范围的钢结构。怎样处理符合 HKIE 规则 1？",
+      "en": "A team is asked to design a steel structure beyond its lead engineer’s competence. What does HKIE Rule 1 require?",
+      "choices": [
+        [
+          "由原负责人签署，施工阶段再补充培训",
+          "Have the lead sign now and train during construction"
+        ],
+        [
+          "以同事愿意复核作为签署的充分条件",
+          "Treat a colleague’s promise to review as sufficient to sign"
+        ],
+        [
+          "请具备相应能力的工程师承担设计责任",
+          "Assign design responsibility to a suitably competent engineer"
+        ],
+        [
+          "将技术责任交由客户的采购经理承担",
+          "Transfer technical responsibility to the client’s buyer"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "规则 1 要求工程师只承担自己能胜任的工作，并核实获授权者的能力。",
+        "Rule 1 ties responsibility to competence, including when authority is delegated."
+      ]
+    },
+    {
+      "topic": "职业伦理 / Professional ethics",
+      "pages": "9–10",
+      "zh": "一位初级工程师提出的修改显著改善了设计。按对同业的责任，负责人应怎样写报告？",
+      "en": "A junior engineer’s change substantially improves a design. How should the lead report it?",
+      "choices": [
+        [
+          "把改动归于签署图纸的负责人",
+          "Attribute the change to the drawing signatory"
+        ],
+        [
+          "如实写明贡献，并给予专业反馈",
+          "Credit the contribution and give professional feedback"
+        ],
+        [
+          "待初级工程师成为会员后再署名",
+          "Withhold credit until the junior becomes a member"
+        ],
+        [
+          "只列出客户的贡献以避免争议",
+          "Mention only the client’s contributions to avoid disagreement"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "规则 2 要求适当承认他人贡献，并支持同业的专业发展。",
+        "Rule 2 calls for proper credit and support for colleagues’ professional development."
+      ]
+    },
+    {
+      "topic": "职业伦理 / Professional ethics",
+      "pages": "11–14",
+      "zh": "评标工程师的配偶持有投标公司的股份。根据规则 3，首先应采取哪项行动？",
+      "en": "A tender evaluator’s spouse holds shares in a bidder. What should the engineer do first under Rule 3?",
+      "choices": [
+        [
+          "书面向雇主披露潜在利益冲突",
+          "Disclose the potential conflict to the employer in writing"
+        ],
+        [
+          "通过给所有标书相同分数解决冲突",
+          "Give every bid the same score to resolve the conflict"
+        ],
+        [
+          "仅向该投标公司口头说明",
+          "Notify only the bidder verbally"
+        ],
+        [
+          "等到该公司中标才作披露",
+          "Disclose only if the bidder wins"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "直系亲属的财务利益也可能影响判断，应让雇主知情并安排后续处理。",
+        "Immediate family financial interests can affect judgement. Written disclosure lets the employer manage the conflict."
+      ]
+    },
+    {
+      "topic": "职业伦理 / Professional ethics",
+      "pages": "12, 15–16",
+      "zh": "管理层为赶工推翻了工程师对公共安全的技术意见。最合乎守则的回应是什么？",
+      "en": "Management overrules engineering advice on a public safety risk to save time. What is the appropriate response?",
+      "choices": [
+        [
+          "等到公众投诉后才评估风险",
+          "Assess the risk only after a public complaint"
+        ],
+        [
+          "把风险限于团队内部讨论直到竣工",
+          "Keep the risk within the team until completion"
+        ],
+        [
+          "说明可预见的后果，并采取合理措施保障公众安全",
+          "Explain foreseeable consequences and take reasonable steps to protect the public"
+        ],
+        [
+          "由管理层承担责任后按原定进度推进即可",
+          "Proceed on schedule once management accepts responsibility"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "规则 3 要求说明专业判断被推翻的后果，规则 4 将公众安全列为优先责任。",
+        "Rule 3 addresses the consequences of overruling engineering judgement. Rule 4 gives public safety overriding priority."
+      ]
+    },
+    {
+      "topic": "职业伦理 / Professional ethics",
+      "pages": "17–19",
+      "zh": "秀茂坪塔吊倒塌时并未吊运重物。哪项检查最直接针对调查所发现的失效部位？",
+      "en": "The Sau Mau Ping crane carried no load when it collapsed. Which check best targets the reported failure?",
+      "choices": [
+        [
+          "检查支承钢架层间的焊接接头",
+          "Inspect welded joints between layers of the supporting steel frame"
+        ],
+        [
+          "复核吊钩的额定载重量",
+          "Verify the hook’s rated lifting capacity"
+        ],
+        [
+          "检查起升钢丝绳的磨损",
+          "Check the hoist rope for wear"
+        ],
+        [
+          "核对当日吊运货物的申报重量",
+          "Check the declared weights of that day’s lifts"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "调查发现支承钢架的焊接接头撕裂，因此检查应直接针对底座的传力连接。",
+        "The investigation found torn welded joints in the supporting frame. Those connections carried load from the crane base."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "29–32",
+      "zh": "某公司负责建造和营运一条隧道，并在专营期结束时移交。属于哪种模式？",
+      "en": "A company builds and operates a tunnel before handing it over at the end of the concession. Which model is this?",
+      "choices": [
+        [
+          "建造、拥有及营运（BOO）",
+          "Build–own–operate (BOO)"
+        ],
+        [
+          "仅委托营运及维护（O&M）",
+          "Operation and maintenance only (O&M)"
+        ],
+        [
+          "建造、营运及移交（BOT）",
+          "Build–operate–transfer (BOT)"
+        ],
+        [
+          "设计及建造（DB）",
+          "Design–build (DB)"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "BOT 的识别点是建造和营运之后，还有专营期满时的移交。",
+        "The defining final step in BOT is transfer after the operating period."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "29–30",
+      "zh": "基础设施完成施工及启用测试后，哪个阶段继续影响全生命周期成本？",
+      "en": "After construction and commissioning, which phase continues to influence whole-life cost?",
+      "choices": [
+        [
+          "首次界定工程范围",
+          "Initial definition of project scope"
+        ],
+        [
+          "概念方案筛选",
+          "Concept screening"
+        ],
+        [
+          "营运、管理与维护",
+          "Operation, management and maintenance"
+        ],
+        [
+          "开工前的资金授权",
+          "Pre-construction funding authorisation"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "投入使用后仍会发生营运及维修开支，应纳入全周期管理。",
+        "Operating and maintenance expenditure continues after commissioning and belongs in life-cycle management."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "34–35",
+      "zh": "以第 1 年为基准年，第 1 年净流出 100 万元，第 2 年净流入 110 万元，折现率为 10%。净现值是多少？",
+      "en": "Year 1 is the base year. Net flows are −1,000,000 in Year 1 and +1,100,000 in Year 2. At 10%, what is the NPV?",
+      "choices": [
+        [
+          "+100,000",
+          "+100,000"
+        ],
+        [
+          "+10,000",
+          "+10,000"
+        ],
+        [
+          "0",
+          "Zero"
+        ],
+        [
+          "−100,000",
+          "−100,000"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "第 2 年只折现一期。−1,000,000 + 1,100,000 ÷ 1.10 = 0。",
+        "Year 2 is one period after the base year. The discounted inflow exactly offsets the initial outflow."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "35",
+      "zh": "在讲义的折现现金流模型中，如何确定财务内部回报率（FIRR）？",
+      "en": "How is the financial internal rate of return (FIRR) found in the lecture’s discounted cash-flow model?",
+      "choices": [
+        [
+          "用总收入除以项目寿命",
+          "Divide total receipts by project life"
+        ],
+        [
+          "求使首年支出等于末年收入的通胀率",
+          "Find the inflation rate equating first-year cost and final-year receipts"
+        ],
+        [
+          "求使项目净现值等于零的折现率",
+          "Find the discount rate that gives an NPV of zero"
+        ],
+        [
+          "以利润最高年份的收入增长率为准",
+          "Use revenue growth in the most profitable year"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "在 FIRR 下，折现后流入与流出的现值相抵。",
+        "At the FIRR, the present values of inflows and outflows balance."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "37–40",
+      "zh": "比较两条铁路走线时，哪组三项指标最能体现讲义的可持续发展框架？",
+      "en": "Which three criteria best reflect the lecture’s sustainability framework when comparing rail alignments?",
+      "choices": [
+        [
+          "施工用电、营运用电、再生能源比例",
+          "Construction energy, operating energy and renewable share"
+        ],
+        [
+          "社区接受程度、生态影响、经济效益",
+          "Community acceptance, ecological impact and economic benefit"
+        ],
+        [
+          "轨道长度、车站数量、列车速度",
+          "Track length, station count and train speed"
+        ],
+        [
+          "建造成本、票务收入、维护开支",
+          "Capital cost, fare revenue and maintenance expenditure"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "这三项分别对应 People、Planet 和 Prosperity，可用来讨论方案取舍。",
+        "The three measures address People, Planet and Prosperity and expose trade-offs between alignments."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "23–25, 45",
+      "zh": "1953 年石硖尾大火后兴建徙置大厦，主要回应哪项迫切需要？",
+      "en": "What immediate need did the resettlement blocks address after the 1953 Shek Kip Mei fire?",
+      "choices": [
+        [
+          "为新工业区增加供水储备",
+          "Add water storage for a new industrial district"
+        ],
+        [
+          "为大批失去住所的居民提供住屋",
+          "Provide housing for a large displaced population"
+        ],
+        [
+          "为铁路通车后的通勤需求扩容",
+          "Increase capacity for rail commuters"
+        ],
+        [
+          "为迁移机场安置货运企业",
+          "Relocate freight businesses displaced by an airport move"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "大火令约 5.3 万人失去住所，推动政府展开徙置工作。",
+        "The fire left about 53,000 people homeless and prompted government resettlement."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "47",
+      "zh": "下列哪一组全部属于第一代新市镇？",
+      "en": "Which group consists entirely of first-generation new towns?",
+      "choices": [
+        [
+          "大埔、粉岭、上水",
+          "Tai Po, Fanling and Sheung Shui"
+        ],
+        [
+          "将军澳、天水围、东涌",
+          "Tseung Kwan O, Tin Shui Wai and Tung Chung"
+        ],
+        [
+          "荃湾、沙田、屯门",
+          "Tsuen Wan, Sha Tin and Tuen Mun"
+        ],
+        [
+          "荃湾、东涌、上水",
+          "Tsuen Wan, Tung Chung and Sheung Shui"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "讲义将荃湾、沙田及屯门列为第一代，大埔等及东涌等分属较后发展阶段。",
+        "The slide places Tsuen Wan, Sha Tin and Tuen Mun in the first generation. Tai Po and Tung Chung belong to later generations."
+      ]
+    },
+    {
+      "topic": "工程项目与发展 / Projects and development",
+      "pages": "49, 53",
+      "zh": "按讲义所列全港十年目标，42 万套房屋中有 29.4 万套为公营房屋。公营房屋占多少？",
+      "en": "The lecture gives a territory-wide target of 420,000 homes, including 294,000 public units. What is the public share?",
+      "choices": [
+        [
+          "30%",
+          "30%"
+        ],
+        [
+          "60%",
+          "60%"
+        ],
+        [
+          "75%",
+          "75%"
+        ],
+        [
+          "70%",
+          "70%"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "294,000 ÷ 420,000 = 0.70。这个数字是讲义中的供应目标比例。",
+        "294,000 divided by 420,000 gives 0.70. This is the share of the stated supply target."
+      ]
+    },
+    {
+      "topic": "防贿与利益冲突 / Integrity and bribery",
+      "pages": "58–62",
+      "zh": "供应商送给采购员一张价值 200 港元的礼券，请他优先处理订单。判断贿赂风险时应怎样看待金额？",
+      "en": "A supplier gives a buyer a HK$200 voucher to prioritise an order. How should the amount affect the bribery analysis?",
+      "choices": [
+        [
+          "低于 500 港元即自动得到豁免",
+          "Amounts below HK$500 are automatically exempt"
+        ],
+        [
+          "金额没有豁免下限，仍须分析利益、目的及雇主许可",
+          "There is no minimum exemption. Assess the advantage, purpose and employer’s permission"
+        ],
+        [
+          "只有超过采购员日薪才算利益",
+          "It is an advantage only above the buyer’s daily pay"
+        ],
+        [
+          "金额只在采购员确实更改订单后才有意义",
+          "The value matters only if the order is changed"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "第 9 条关注与代理人业务有关的利益及其目的，少量礼券也可能构成利益。",
+        "Section 9 focuses on an advantage linked to the agent’s business and its purpose. A small voucher can qualify."
+      ]
+    },
+    {
+      "topic": "防贿与利益冲突 / Integrity and bribery",
+      "pages": "62–63",
+      "zh": "下列哪项最符合讲义对「款待」的定义？",
+      "en": "Which item best fits the lecture’s definition of entertainment?",
+      "choices": [
+        [
+          "可日后兑换晚餐的礼券",
+          "A voucher redeemable for a later dinner"
+        ],
+        [
+          "向雇员支付的介绍佣金",
+          "A referral commission paid to an employee"
+        ],
+        [
+          "为雇员免除的一笔债务",
+          "A debt waived for an employee"
+        ],
+        [
+          "在招待当场享用的晚餐",
+          "A dinner consumed at the hosted event"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "定义涵盖当场享用的食物或饮品，以及同时提供的相关娱乐。礼券可留待日后使用。",
+        "The definition covers food or drink consumed on the occasion and connected entertainment provided then. A voucher is redeemable later."
+      ]
+    },
+    {
+      "topic": "防贿与利益冲突 / Integrity and bribery",
+      "pages": "61, 65",
+      "zh": "代理人收下利益作为泄露标价的报酬，但后来并无机会泄露。哪项符合第 11 条？",
+      "en": "An agent accepts an advantage as a reward for leaking a tender price but never has the opportunity. What follows under section 11?",
+      "choices": [
+        [
+          "缺乏实行机会本身不能成为抗辩",
+          "Lack of opportunity is not itself a defence"
+        ],
+        [
+          "必须先证明实际泄密才可追究",
+          "An actual leak must first be proved"
+        ],
+        [
+          "只要退回利益便自动免责",
+          "Returning the advantage automatically clears liability"
+        ],
+        [
+          "只有提供利益的一方可能被追究",
+          "Only the giver can face liability"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "第 11 条涵盖无权、无机会、无意实行或实际未实行等情况。",
+        "Section 11 addresses lack of power, opportunity or intent to carry out the act, and failure to carry it out."
+      ]
+    },
+    {
+      "topic": "防贿与利益冲突 / Integrity and bribery",
+      "pages": "66–67",
+      "zh": "雇员故意提交虚假进度报告，企图令雇主多付款。哪项条文最直接适用？",
+      "en": "An employee deliberately submits a false progress report to induce an employer to overpay. Which provision most directly addresses this?",
+      "choices": [
+        [
+          "《防止贿赂条例》第 9(3) 条",
+          "POBO section 9(3)"
+        ],
+        [
+          "有关行业惯例抗辩的第 19 条",
+          "Section 19 on customary practices"
+        ],
+        [
+          "示范法关于平等待遇的第 18 条",
+          "Model Law Article 18 on equal treatment"
+        ],
+        [
+          "《调解条例》第 8 条",
+          "Section 8 of the Mediation Ordinance"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "第 9(3) 条针对代理人意图欺骗主事人而使用在关键事项上失实的文件。",
+        "Section 9(3) concerns an agent using a materially false or misleading document with intent to deceive the principal."
+      ]
+    },
+    {
+      "topic": "防贿与利益冲突 / Integrity and bribery",
+      "pages": "68–70",
+      "zh": "采购员与投标商有财务关系。仅凭这项事实，最稳妥的判断是什么？",
+      "en": "A procurement officer has a financial interest in a bidder. What can be concluded from that fact alone?",
+      "choices": [
+        [
+          "已证明雇员收受了贿款",
+          "Receipt of a bribe has been proved"
+        ],
+        [
+          "存在应披露和管理的利益冲突",
+          "There is a conflict of interest to disclose and manage"
+        ],
+        [
+          "只要尚未批标便没有利益冲突",
+          "There is no conflict before contract award"
+        ],
+        [
+          "已证明雇员使用了虚假文件",
+          "Use of a false document has been proved"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "私利与公务职责重叠即可产生冲突。证明贿赂或欺骗还需相应证据。",
+        "Private interests can conflict with official duties before an award. Bribery or deception requires evidence of its own elements."
+      ]
+    },
+    {
+      "topic": "工务计划 / Public works",
+      "pages": "75",
+      "zh": "按讲义的工务计划流程，估算为 4,800 万港元的项目通常走哪条路径？",
+      "en": "Under the lecture’s Public Works Programme diagram, which route applies to a HK$48 million project?",
+      "choices": [
+        [
+          "丁级（D）",
+          "Category D"
+        ],
+        [
+          "丙级转甲级，直接跳过乙级",
+          "C directly to A, bypassing B"
+        ],
+        [
+          "直接升至甲级",
+          "Direct entry to A"
+        ],
+        [
+          "从甲级降至乙级",
+          "Downgrade from A to B"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "讲义以 5,000 万港元划分路径，低于该金额的项目列入丁级路径。",
+        "The slide uses HK$50 million as the dividing line. Projects below it take the Category D route."
+      ]
+    },
+    {
+      "topic": "工务计划 / Public works",
+      "pages": "76–77",
+      "zh": "需要说明收地、树木保育、工程成本和工期以判断可行性。应由谁主要拟备哪份文件？",
+      "en": "Land, tree preservation, cost and programme must be examined for feasibility. Who prepares the relevant document?",
+      "choices": [
+        [
+          "财务委员会拟备工程计划说明书（PDS）",
+          "The Finance Committee prepares the Project Definition Statement"
+        ],
+        [
+          "工务部门拟备技术可行性说明书（TFS）",
+          "The works department prepares the Technical Feasibility Statement"
+        ],
+        [
+          "城规会拟备工务拨款申请",
+          "The Town Planning Board prepares the works funding request"
+        ],
+        [
+          "承建商拟备资源分配工作（RAE）",
+          "The contractor prepares the Resource Allocation Exercise"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "PDS 说明政策需要与项目范围，TFS 则由工务部门分析技术和实施条件。",
+        "The PDS defines the policy need and scope. The works department’s TFS examines feasibility and implementation."
+      ]
+    },
+    {
+      "topic": "工务计划 / Public works",
+      "pages": "78",
+      "zh": "工程进入丙级后，可以合理推断什么？",
+      "en": "What can be inferred once a project enters Category C?",
+      "choices": [
+        [
+          "可开展概念设计，施工拨款仍待落实",
+          "Concept design can proceed while construction funding remains uncommitted"
+        ],
+        [
+          "已取得财委会批准的施工拨款",
+          "Finance Committee construction funding is secured"
+        ],
+        [
+          "三年后会自动升级到乙级",
+          "It automatically becomes Category B after three years"
+        ],
+        [
+          "已完成招标并委任承建商",
+          "The tender is complete and a contractor appointed"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "丙级表示纳入工务计划。三年内未升级通常须申请保留。",
+        "Category C enters the programme. Retention generally requires approval if no upgrade occurs within three years."
+      ]
+    },
+    {
+      "topic": "工务计划 / Public works",
+      "pages": "79–80",
+      "zh": "项目已完成乙级阶段的勘察与设计。哪项决定使它升为甲级？",
+      "en": "A Category B project has completed investigations and design. Which decision upgrades it to Category A?",
+      "choices": [
+        [
+          "运输署完成初步交通评分",
+          "The Transport Department completes preliminary scoring"
+        ],
+        [
+          "工务部门签署技术可行性说明书",
+          "The works department signs its feasibility statement"
+        ],
+        [
+          "政策局确认有必要立项",
+          "The policy bureau confirms a project need"
+        ],
+        [
+          "立法会财务委员会批准拨款",
+          "Funding approval by the Legislative Council Finance Committee"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "财务委员会批准拨款是升甲级、准备招标和开工的关键步骤。",
+        "Finance Committee funding approval enables the Category A upgrade for tendering and construction."
+      ]
+    },
+    {
+      "topic": "工务计划 / Public works",
+      "pages": "81, 84–88",
+      "zh": "年度资源分配工作中，哪组资料最能帮助比较两项道路改善工程的优先次序？",
+      "en": "Which evidence best supports ranking two road improvements in the annual Resource Allocation Exercise?",
+      "choices": [
+        [
+          "工程名称出现的先后和报告页数",
+          "The order of project names and length of each report"
+        ],
+        [
+          "仅比较两个地区的人口总数",
+          "The districts’ population totals alone"
+        ],
+        [
+          "仅比较两项工程的合约总价",
+          "Contract prices alone"
+        ],
+        [
+          "挤塞及意外数据、行人需要、成本效益和经常开支",
+          "Congestion and crash data, pedestrian needs, value for money and recurrent costs"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "排序同时考虑项目目标、交通和安全成效、政策因素及成本。",
+        "Priority assessment weighs project objectives, transport and safety effects, policy factors and cost."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "92–93",
+      "zh": "住宅、商店和休闲设施集中在铁路站步行范围内。哪项最能解释这种布局？",
+      "en": "Homes, shops and leisure facilities cluster within walking distance of a rail station. Which concept best explains the layout?",
+      "choices": [
+        [
+          "以高速公路为核心的开发",
+          "Motorway-oriented development"
+        ],
+        [
+          "分散式低密度扩展",
+          "Dispersed low-density expansion"
+        ],
+        [
+          "按单一功能分离用地",
+          "Single-use segregation"
+        ],
+        [
+          "公共交通导向发展（TOD）",
+          "Transit-oriented development"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "TOD 将混合用途和步行可达性结合在优质公共交通节点周边。",
+        "TOD combines mixed uses and walkability around high-quality public transport."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "94–95",
+      "zh": "一幅地盘面积为 2,400 平方米，总楼面面积为 12,000 平方米。地积比率为多少？",
+      "en": "A site has an area of 2,400 m² and gross floor area of 12,000 m². What is its plot ratio?",
+      "choices": [
+        [
+          "0.2",
+          "0.2"
+        ],
+        [
+          "5",
+          "5"
+        ],
+        [
+          "2.4",
+          "2.4"
+        ],
+        [
+          "12",
+          "12"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "地积比率等于总楼面面积除以地盘面积，即 12,000 ÷ 2,400 = 5。",
+        "Plot ratio equals gross floor area divided by site area, giving 12,000 ÷ 2,400 = 5."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "94",
+      "zh": "规划师希望避免高噪音工业活动与住宅相邻。哪项工具最直接处理用途相容性？",
+      "en": "A planner wants to separate noisy industrial activity from housing. Which tool most directly addresses use compatibility?",
+      "choices": [
+        [
+          "进行年度拨款排序",
+          "Ranking annual funding bids"
+        ],
+        [
+          "计算工程财务内部回报率",
+          "Calculating project FIRR"
+        ],
+        [
+          "土地用途分区",
+          "Land-use zoning"
+        ],
+        [
+          "调整交通灯绿灯时间",
+          "Adjusting signal green times"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "分区规定土地可作哪些用途，可以分隔互不相容的活动。",
+        "Zoning specifies permissible land uses and can separate incompatible activities."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "98–100",
+      "zh": "法定图则将一片土地列作政府、机构或社区用途。要查看其中拟设学校的具体位置，应先查哪份部门图则？",
+      "en": "A statutory plan shows a broad Government, Institution or Community zone. Which departmental plan can identify the intended school site?",
+      "choices": [
+        [
+          "发展大纲图（ODP）",
+          "Outline Development Plan"
+        ],
+        [
+          "分区计划大纲图（OZP）上的大类分区",
+          "The broad zone on the Outline Zoning Plan"
+        ],
+        [
+          "工程计划说明书（PDS）",
+          "Project Definition Statement"
+        ],
+        [
+          "全港运输策略蓝图",
+          "The territory-wide Transport Strategy Blueprint"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "ODP 将较宽泛的法定分区细化为学校、诊所等具体用途。",
+        "The ODP translates broad statutory zones into specific sites such as schools and clinics."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "101–102",
+      "zh": "谁负责审议规划许可申请及对法定草图的申述？",
+      "en": "Which body considers planning applications and representations on draft statutory plans?",
+      "choices": [
+        [
+          "城市规划委员会",
+          "Town Planning Board"
+        ],
+        [
+          "运输署",
+          "Transport Department"
+        ],
+        [
+          "立法会财务委员会",
+          "Legislative Council Finance Committee"
+        ],
+        [
+          "工务部门的工程主管",
+          "The works department’s project director"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "城规会负责法定规划并审议申请与申述，发展局和规划署另有政策及执行职责。",
+        "The Board handles statutory planning applications and representations. The Development Bureau and Planning Department have distinct policy and operational roles."
+      ]
+    },
+    {
+      "topic": "土地用途规划 / Land-use planning",
+      "pages": "104–108",
+      "zh": "评估私人住宅停车位供应时，怎样使用《香港规划标准与准则》？",
+      "en": "How should the Hong Kong Planning Standards and Guidelines be used to assess residential parking provision?",
+      "choices": [
+        [
+          "将指引视作每个地盘完全相同的法定配额",
+          "Treat the guidance as an identical statutory quota for every site"
+        ],
+        [
+          "由发展商以市场租金取代规划评估",
+          "Substitute market rents for planning assessment"
+        ],
+        [
+          "仅以住宅户数决定供应，无须考虑道路容量",
+          "Use flat count alone, disregarding road capacity"
+        ],
+        [
+          "结合密度、可达性、需求及地盘情况运用指引",
+          "Apply the guidance with density, accessibility, demand and site conditions"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "HKPSG 是规划参考。第 8 章要求结合交通与地盘条件考虑实际供应。",
+        "The HKPSG is planning guidance. Chapter 8 links provision to transport and site conditions."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "111–115",
+      "zh": "蓝图如何区分铁路和主要道路的策略走廊布局？",
+      "en": "How does the blueprint distinguish the strategic rail and major road corridors?",
+      "choices": [
+        [
+          "铁路三纵三横，主要道路五纵五横",
+          "Three of each for rail, five of each for major roads"
+        ],
+        [
+          "铁路五纵五横，主要道路三纵三横",
+          "Five vertical and five horizontal for rail, three of each for major roads"
+        ],
+        [
+          "铁路和主要道路均为三纵五横",
+          "Three vertical and five horizontal for both"
+        ],
+        [
+          "铁路和主要道路均为五纵三横",
+          "Five vertical and three horizontal for both"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "讲义分别用五纵五横描述铁路网，用三纵三横描述主要道路网。",
+        "The lecture uses a five-by-five corridor layout for rail and a three-by-three layout for major roads."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "117–118",
+      "zh": "一条小巴路线在不同时段需求差异很大。哪项措施最符合需求响应式公共交通？",
+      "en": "Minibus demand varies substantially over the day. Which measure exemplifies demand-responsive public transport?",
+      "choices": [
+        [
+          "按实际需求调整路线和班次",
+          "Adjust routes and schedules to observed demand"
+        ],
+        [
+          "全年固定车辆数量并延长每个站的停留时间",
+          "Keep fleet deployment fixed and extend dwell time at every stop"
+        ],
+        [
+          "只在车站安装到站显示屏",
+          "Only install arrival displays at stops"
+        ],
+        [
+          "对所有时段采用相同班次",
+          "Use identical frequencies throughout the day"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "需求响应式服务运用较灵活的路线和时间安排，令供给配合客量。",
+        "Demand-responsive service uses flexible routes and schedules to align supply with passenger demand."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "120–122",
+      "zh": "实时交通灯调节系统利用传感器测得支路车流突然增加。系统可直接调整什么？",
+      "en": "Sensors detect a sudden rise in side-road demand. What can the real-time adaptive traffic signal system adjust directly?",
+      "choices": [
+        [
+          "路口所在区域的地积比率",
+          "The neighbourhood’s plot ratio"
+        ],
+        [
+          "道路工程的拨款级别",
+          "The funding category of the road project"
+        ],
+        [
+          "沿线铁路的载客量",
+          "Passenger capacity of the railway"
+        ],
+        [
+          "各方向的绿灯时间",
+          "Green time allocated to movements"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "系统根据雷达、热能或光学传感器取得的实时数据优化配时。",
+        "The system uses live radar, thermal or optical sensor data to optimise signal timings."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "120, 123",
+      "zh": "汀九桥智慧公路试点所报告的「接近 90%」降幅指哪项指标？",
+      "en": "Which metric fell by nearly 90% in the Ting Kau Bridge smart motorway pilot?",
+      "choices": [
+        [
+          "全部交通意外宗数",
+          "Total number of traffic crashes"
+        ],
+        [
+          "独立灯控路口的平均等候时间",
+          "Average waiting time at isolated signalised junctions"
+        ],
+        [
+          "事故侦测时间",
+          "Incident detection time"
+        ],
+        [
+          "每日行车时间",
+          "Daily journey time"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "接近 90% 指事故侦测时间。另一个交通灯试点报告的平均等候时间减幅约为 5%–10%。",
+        "Nearly 90% refers to incident detection time. A separate signal trial reported roughly 5–10% shorter average waits."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "127, 129",
+      "zh": "哪项新发展区规划最符合「15 分钟生活圈」？",
+      "en": "Which new development area design best reflects the 15-minute neighbourhood?",
+      "choices": [
+        [
+          "要求所有商业车位每日只开放 15 分钟",
+          "Limit every commercial parking space to 15 minutes a day"
+        ],
+        [
+          "把日常所需设施与住宅以便捷步行及绿色出行网络连接",
+          "Connect homes and everyday services through convenient walking and green travel routes"
+        ],
+        [
+          "规定所有巴士统一以 15 分钟为班距",
+          "Set every bus service to a uniform 15-minute interval"
+        ],
+        [
+          "确保所有居民开车 15 分钟内到达机场",
+          "Guarantee a 15-minute drive to the airport for all residents"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "这个概念把土地用途与道路设计结合，把日常出行便利及主动出行放在首位。",
+        "The concept integrates land use and street design to make daily activities accessible through active and green travel."
+      ]
+    },
+    {
+      "topic": "智慧与可持续交通 / Smart transport",
+      "pages": "130–131",
+      "zh": "在合适的灯控路口增设对角行人过路处，讲义强调的直接好处是什么？",
+      "en": "What direct benefit does the lecture identify for diagonal crossings at suitable signalised junctions?",
+      "choices": [
+        [
+          "增加附近住宅的许可楼面面积",
+          "Increasing permitted residential floor area nearby"
+        ],
+        [
+          "减少所有路口对交通信号的需求",
+          "Removing the need for signals at all junctions"
+        ],
+        [
+          "令每个方向的车辆同时获得绿灯",
+          "Simultaneous green lights for traffic on all approaches"
+        ],
+        [
+          "缩短行人步程及过路所需时间",
+          "Shorter walking distance and crossing time for pedestrians"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "行人可直接往对角目的地，省去绕行路口两边的路程。",
+        "Pedestrians can reach the opposite corner directly instead of walking around two sides of the junction."
+      ]
+    }
+  ],
+  [
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "3–6, 24",
+      "zh": "车窗上贴有标价和联系电话，车主没有承诺售予首位回应者。按讲义的分析，这张告示最可能是什么？",
+      "en": "A car windscreen notice gives a price and contact number but makes no promise to the first respondent. How is it most likely classified?",
+      "choices": [
+        [
+          "给首位来电者的不可撤销期权",
+          "An irrevocable option for the first caller"
+        ],
+        [
+          "要约邀请",
+          "An invitation to treat"
+        ],
+        [
+          "向公众发出的单方要约",
+          "A unilateral offer to the world"
+        ],
+        [
+          "对买方要约的承诺",
+          "Acceptance of a buyer’s offer"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "普通售卖告示邀请买方出价。判断重点是文字是否显示卖方愿在对方回应时立即受约束。",
+        "An ordinary sales notice invites offers. The issue is whether its wording shows an intention to be bound immediately upon a response."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "25–27",
+      "zh": "广告明确承诺，任何人按指定方法使用产品后仍出现指定情况，即可获赏。按 Carlill，何时构成承诺？",
+      "en": "An advert promises a reward to anyone who uses a product as directed and satisfies a stated condition. Under Carlill, how is the offer accepted?",
+      "choices": [
+        [
+          "公司事后另签奖赏合同时",
+          "Only when the company signs a later reward agreement"
+        ],
+        [
+          "读到广告时",
+          "By reading the advert"
+        ],
+        [
+          "询问产品价格时",
+          "By asking its price"
+        ],
+        [
+          "完成广告列明的条件时",
+          "By performing the stated conditions"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "单方要约可向公众发出，完成规定行为即可接受该要约。",
+        "A unilateral offer may be addressed to the public. Performance of the specified conditions constitutes acceptance."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "29–32",
+      "zh": "买家问某土地的最低售价，业主只回复「90 万元」。按 Harvey v Facey，买家回复「我买」有什么效果？",
+      "en": "A buyer asks for a property’s lowest price. The owner replies only “900,000”. Under Harvey v Facey, what is the effect of the buyer saying “I’ll buy”?",
+      "choices": [
+        [
+          "买家提出购买要约，仍需业主接受",
+          "The buyer makes an offer that the owner must accept for a contract"
+        ],
+        [
+          "买家已接受业主的单方要约",
+          "The buyer has accepted the owner’s unilateral offer"
+        ],
+        [
+          "业主与买家已按最低价订立合同",
+          "A contract has formed at the quoted minimum price"
+        ],
+        [
+          "业主须为买家保留物业一段合理时间",
+          "The owner must reserve the property for a reasonable time"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "单纯说明最低价是在提供资料。还要有愿意按该价订约的表示才可能构成要约。",
+        "A bare minimum-price quotation supplies information. An offer also requires an indication of willingness to contract on that basis."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "33–36",
+      "zh": "卖方出价 1,000 英镑，买方提出 950 英镑。卖方拒绝后，买方想接受原价。按 Hyde v Wrench，结果如何？",
+      "en": "A seller offers at £1,000. The buyer counteroffers £950, which the seller rejects, then seeks to accept £1,000. What follows under Hyde v Wrench?",
+      "choices": [
+        [
+          "950 英镑的反要约已终止原要约",
+          "The £950 counteroffer terminated the original offer"
+        ],
+        [
+          "买方可强制卖方按两个价格之一出售",
+          "The buyer may compel sale at either price"
+        ],
+        [
+          "卖方拒绝反要约即自动恢复原要约",
+          "Rejection of the counteroffer automatically revived the original"
+        ],
+        [
+          "原要约一直有效，买方可随时接受",
+          "The original offer stayed open for acceptance at any time"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "反要约提出不同交易条件。买方之后回到旧价格，仍须卖方重新同意。",
+        "A counteroffer proposes different terms. Returning to the earlier figure then requires fresh agreement from the seller."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "6–8, 33–37",
+      "zh": "二手车例中，Peter 已还价 9.5 万港元，随后邮寄 9.8 万港元支票。为何未能按 John 早前的条件成交？",
+      "en": "In the car example, Peter countered at HK$95,000, then posted a cheque for HK$98,000. Why did this fail to conclude a contract on John’s earlier terms?",
+      "choices": [
+        [
+          "只有金额有意义，还价不会影响要约效力",
+          "Only the amount matters and a counteroffer leaves the offer open"
+        ],
+        [
+          "John 对 9.5 万元的沉默已构成承诺",
+          "John’s silence had already accepted HK$95,000"
+        ],
+        [
+          "只要信件已经挂号，合同即在寄出时成立",
+          "Registered posting concluded the contract immediately"
+        ],
+        [
+          "原要约已因反要约终止，支票也不符合银行转账条件",
+          "The counteroffer ended the old offer, and a cheque did not meet the bank-transfer term"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "须先找出仍有效的要约，再比较回应的实质条款。邮递规则不能恢复已终止的要约。",
+        "Identify the live offer before comparing terms. The postal rule cannot revive a terminated offer."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "11–14",
+      "zh": "要约人承诺将要约保留六周，但对方没有为保留期提供对价。承诺作出前，对方已收到撤回通知。哪项最符合 Routledge v Grant？",
+      "en": "An offeror promises six weeks to accept. There is no consideration for keeping it open. Revocation reaches the offeree before acceptance. What follows under Routledge v Grant?",
+      "choices": [
+        [
+          "撤回可以生效",
+          "The revocation can take effect"
+        ],
+        [
+          "受要约人只要六周内寄回信件便可成交",
+          "Posting any reply within six weeks creates a contract"
+        ],
+        [
+          "撤回只有取得受要约人同意才有效",
+          "Withdrawal requires the offeree’s consent"
+        ],
+        [
+          "要约人六周内必受保留期约束",
+          "The offeror is necessarily bound for the full six weeks"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "没有具约束力的保留要约安排时，要约一般可在被接受前撤回。",
+        "Without a binding arrangement to keep it open, an offer can generally be revoked before acceptance."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "14–17",
+      "zh": "卖方周一寄出撤回信，买方周二以有效电报承诺，周三才收到撤回信。依 Byrne v Van Tienhoven，哪项正确？",
+      "en": "Revocation is posted on Monday. A valid acceptance reaches the seller by telegram on Tuesday. The revocation arrives on Wednesday. What follows under Byrne v Van Tienhoven?",
+      "choices": [
+        [
+          "只有以同一媒介传送承诺与撤回才有效",
+          "Acceptance and revocation must use the same medium"
+        ],
+        [
+          "撤回于周一寄出时生效",
+          "Revocation took effect on posting on Monday"
+        ],
+        [
+          "周二承诺时要约仍有效",
+          "The offer was still open when accepted on Tuesday"
+        ],
+        [
+          "周三收到撤回信追溯取消合同",
+          "Wednesday’s receipt cancels the contract retrospectively"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "撤回须传达给受要约人。这里承诺先于撤回到达，合同已成立。",
+        "Revocation must be communicated to the offeree. The effective acceptance came first and formed a contract."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "18–23",
+      "zh": "有人承诺「你若还清这些按揭分期，我就转让房屋」。受要约人已开始并持续按期还款。哪宗案例最贴近？",
+      "en": "A person promises to transfer a house if the offeree pays the mortgage instalments. The offeree has started and continues paying. Which authority is closest?",
+      "choices": [
+        [
+          "Errington v Errington & Woods",
+          "Errington v Errington & Woods"
+        ],
+        [
+          "Harvey v Facey",
+          "Harvey v Facey"
+        ],
+        [
+          "Fisher v Bell",
+          "Fisher v Bell"
+        ],
+        [
+          "Dickinson v Dodds",
+          "Dickinson v Dodds"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "Errington 涉及以履行按揭还款接受单方要约。持续履行期间，撤回受到限制。",
+        "Errington concerned a unilateral promise tied to mortgage payments. Revocation was restricted while performance continued."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "28",
+      "zh": "采购方和供货方反复交换附不同条款的表格。收到最后一份反要约后，另一方按其供货。依讲义的「最后一击」示例，关键是什么？",
+      "en": "Buyer and supplier exchange conflicting forms. The recipient of the last counteroffer then supplies on those terms. What matters in the lecture’s “last shot” example?",
+      "choices": [
+        [
+          "双方条款有差异就永远不能成交",
+          "Differences in forms permanently prevent a contract"
+        ],
+        [
+          "第一份表格一律优先",
+          "The first form always prevails"
+        ],
+        [
+          "买方的表格在所有交易中自动优先",
+          "The buyer’s form automatically prevails in every transaction"
+        ],
+        [
+          "履行行为可能表示接受最后一份反要约",
+          "Performance may signify acceptance of the last counteroffer"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "应按发出条款与履行的顺序，判断哪组条款获行为接受。",
+        "Trace the sequence of forms and conduct to identify the terms accepted by performance."
+      ]
+    },
+    {
+      "topic": "合同法 / Contract law",
+      "pages": "38–40",
+      "zh": "双方预期可用邮递承诺，邮递规则适用。受要约人妥为寄出无条件承诺信。通常何时生效？",
+      "en": "Post is an authorised means of acceptance and the postal rule applies. When does a properly posted, unconditional acceptance normally take effect?",
+      "choices": [
+        [
+          "寄出承诺信时",
+          "When the acceptance is posted"
+        ],
+        [
+          "要约人另行确认时",
+          "When the offeror sends a further confirmation"
+        ],
+        [
+          "受要约人收到回执时",
+          "When the offeree receives a delivery receipt"
+        ],
+        [
+          "要约人拆开信件时",
+          "When the offeror opens the letter"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "Adams v Lindsell 说明在邮递规则适用时，承诺的生效时间可早于实际收件。",
+        "Adams v Lindsell illustrates acceptance taking effect on posting before actual receipt."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "44–45, 49–51",
+      "zh": "朋友购买饮品给顾客饮用。即使顾客与制造商没有合同，哪项原则能说明制造商可能负有注意义务？",
+      "en": "A friend buys a drink for a consumer. Which principle can ground a manufacturer’s duty despite no contract with the consumer?",
+      "choices": [
+        [
+          "最后一击原则",
+          "The last shot principle"
+        ],
+        [
+          "Donoghue v Stevenson 的邻人原则",
+          "The neighbour principle in Donoghue v Stevenson"
+        ],
+        [
+          "自愿承担风险原则",
+          "Voluntary assumption of risk"
+        ],
+        [
+          "承诺的镜像规则",
+          "The mirror image rule of acceptance"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "应合理顾及可能因自己的行为而受到密切、直接影响的人，注意义务可独立于合同。",
+        "Reasonable care extends to people closely and directly affected by one’s conduct. A duty can arise independently of contract."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "46, 52–53",
+      "zh": "在讲义采用的 Caparo 框架中，已考虑损害可预见性和双方关系的紧密程度。还需问什么？",
+      "en": "In the lecture’s Caparo framework, foreseeability and proximity have been considered. What further question remains?",
+      "choices": [
+        [
+          "被告是否曾承认全部损失",
+          "Has the defendant admitted every loss?"
+        ],
+        [
+          "施加注意义务是否公平、公正及合理",
+          "Is it fair, just and reasonable to impose a duty?"
+        ],
+        [
+          "原告是否与被告订有书面合同",
+          "Did the claimant sign a written contract with the defendant?"
+        ],
+        [
+          "原告是否已知道确切赔偿金额",
+          "Does the claimant already know the exact damages?"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "Caparo 的三项考量为可预见性、紧密程度，以及施加义务是否公平、公正及合理。",
+        "The third consideration is the fairness, justice and reasonableness of imposing a duty."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "54–55",
+      "zh": "学车者操作失误撞伤乘客。根据 Nettleship v Weston，判断其驾驶行为时采用什么标准？",
+      "en": "A learner driver injures a passenger through a driving error. What standard applies under Nettleship v Weston?",
+      "choices": [
+        [
+          "教车乘客认为可接受的个人水平",
+          "The individual standard accepted by the instructor-passenger"
+        ],
+        [
+          "具有相同学车时数者的平均水平",
+          "Average skill of learners with the same number of lessons"
+        ],
+        [
+          "仅以该司机平日的个人表现作比较",
+          "Only the driver’s usual personal performance"
+        ],
+        [
+          "合格且合理谨慎的司机标准",
+          "The standard of a reasonably competent driver"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "经验不足不会降低所要求的客观驾驶标准。",
+        "Inexperience does not lower the objective standard required of a driver."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "56–58",
+      "zh": "Cork 案中，工人发病后从缺乏护栏的平台坠落。哪项证据最支持护栏缺失与死亡之间的事实因果关系？",
+      "en": "In Cork a worker suffered a fit and fell from an unguarded platform. Which finding most strongly supports factual causation?",
+      "choices": [
+        [
+          "工人本人知道自己的病史",
+          "The worker knew his medical history"
+        ],
+        [
+          "雇主并不知道工人有病史",
+          "The employer did not know of the medical condition"
+        ],
+        [
+          "若设置护栏，很可能避免该次坠落",
+          "A guardrail would probably have prevented the fall"
+        ],
+        [
+          "工作平台位于工厂内部",
+          "The platform was inside a factory"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "「若非」检验比较尽责与失责两种情况下的结果。护栏本可防止坠落，便支持因果关系。",
+        "The but-for test compares the outcome with proper precautions. A guardrail that would have prevented the fall supports causation."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "56, 60",
+      "zh": "Barnett 案中，即使病人及时接受诊治，也会死于同一中毒。哪一要件未获证明？",
+      "en": "In Barnett, timely treatment would still have resulted in death from the same poisoning. Which element was not established?",
+      "choices": [
+        [
+          "医生与病人之间存在接触的可能性",
+          "The possibility of contact between doctor and patient"
+        ],
+        [
+          "原告实际遭受损害",
+          "The occurrence of actual harm"
+        ],
+        [
+          "医疗疏漏与死亡之间的事实因果关系",
+          "Factual causation between the omission and death"
+        ],
+        [
+          "涉案人员具有医疗背景",
+          "The medical background of the persons involved"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "即使采取应有措施，同一死亡结果仍会发生，因此失责未通过「若非」检验。",
+        "The same death would have occurred with proper care, so the omission failed the but-for test."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "42–48",
+      "zh": "Dennis 因缺陷梯级受伤，同时未按规定使用固定挡块。若用了挡块仍会受同样伤害，该违规对损害有何影响？",
+      "en": "Dennis is injured by a defective rung and omitted a required restraining block. If using it would not have prevented the same injury, what follows?",
+      "choices": [
+        [
+          "雇主提供安全设备的义务随即终止",
+          "The employer’s equipment duty ended immediately"
+        ],
+        [
+          "该违规没有促成此项损害",
+          "That omission did not contribute to this injury"
+        ],
+        [
+          "违反公司规定即须固定扣减一半赔偿",
+          "Breaking a company rule automatically halves damages"
+        ],
+        [
+          "挡块的遗漏中断了梯级缺陷的因果链",
+          "The missing block broke the causal chain from the defective rung"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "应分别分析梯级失效和没有使用挡块各自的影响。按题意，损害来自缺陷梯级。",
+        "Consider each alleged fault separately. On these facts the faulty rung caused the injury even if the block had been used."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "59",
+      "zh": "原告未扣安全带，使原本较轻的伤势加重。哪项抗辩最贴切，可能带来什么后果？",
+      "en": "Failure to wear a seat belt worsened a claimant’s injuries. Which defence fits, and with what possible effect?",
+      "choices": [
+        [
+          "严格责任，赔偿必然加倍",
+          "Strict liability, necessarily doubling damages"
+        ],
+        [
+          "自愿承担风险，必然完全免责",
+          "Volenti, necessarily defeating the entire claim"
+        ],
+        [
+          "无因果关系，原告不能索偿任何伤害",
+          "No causation, barring recovery for any injury"
+        ],
+        [
+          "共同疏忽，可按所负责任扣减赔偿",
+          "Contributory negligence, potentially reducing damages"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "原告对伤势程度有所贡献可导致比例扣减。自愿承担风险另需证明原告接受有关风险。",
+        "Contribution to the extent of injury may reduce damages proportionately. Volenti requires acceptance of the risk."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "61–62",
+      "zh": "在 Knightley v Johns 中，哪项后续事件被上诉法院视为切断因果链？",
+      "en": "In Knightley v Johns, which later event did the appellate court treat as breaking the causal chain?",
+      "choices": [
+        [
+          "督察未封闭隧道并指示警员逆行",
+          "The inspector failed to close the tunnel and ordered an officer against traffic"
+        ],
+        [
+          "警方接报后到场",
+          "Police arrived after receiving the report"
+        ],
+        [
+          "警员在隧道内执行正常巡逻",
+          "An officer carried out an ordinary patrol in the tunnel"
+        ],
+        [
+          "最初司机在隧道出口附近翻车",
+          "The original driver overturned near the tunnel exit"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "警员到场是可预见的，但督察的疏忽指令构成了新的介入行为。",
+        "Police attendance was foreseeable. The inspector’s negligent instruction was a new intervening act."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "63–65",
+      "zh": "工友在执行职务时疏忽，令另一人受伤。将工友的侵权行为归责于雇主，属于哪类责任？",
+      "en": "A co-worker negligently injures someone in the course of employment. Which liability attributes that tort to the employer?",
+      "choices": [
+        [
+          "未履行悬赏承诺的合同责任",
+          "Contractual liability for failing to honour a reward"
+        ],
+        [
+          "雇主自身未维护设备的直接责任",
+          "Direct liability for the employer’s own equipment maintenance"
+        ],
+        [
+          "危险物逸出的严格责任",
+          "Strict liability for an escape from land"
+        ],
+        [
+          "替代责任",
+          "Vicarious liability"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "替代责任着眼于雇员执行职务时的侵权。雇主自身在设备或管理上的失责另行判断。",
+        "Vicarious liability attributes an employee’s work-related tort to the employer. The employer’s own equipment or management failures are assessed separately."
+      ]
+    },
+    {
+      "topic": "侵权法 / Tort law",
+      "pages": "66–68",
+      "zh": "讲义以 Rylands v Fletcher 的水库淹矿案说明严格责任。哪项事实最能体现此案的责任基础？",
+      "en": "The lecture uses Rylands v Fletcher to illustrate strict liability. Which fact best captures the basis of liability?",
+      "choices": [
+        [
+          "被告的雇员驾驶车辆时违规",
+          "The defendant’s employee committed a driving offence"
+        ],
+        [
+          "土地上蓄积的水逸出并损害邻地矿井",
+          "Water accumulated on land escaped and damaged a neighbouring mine"
+        ],
+        [
+          "矿主与水库业主签订了供水合同",
+          "The mine and reservoir owners signed a water supply contract"
+        ],
+        [
+          "矿主已同意承担水库的一切风险",
+          "The mine owner agreed to bear every reservoir risk"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "案中水经旧矿道逸出并造成损害。严格责任规则在其条件满足时，无须证明被告疏忽。",
+        "Water escaped through old shafts and caused damage. When the rule’s requirements are met, negligence need not be proved."
+      ]
+    },
+    {
+      "topic": "工程付款审裁 / Payment adjudication",
+      "pages": "69–70",
+      "zh": "依讲义门槛，以下哪一份主合约仅从合约金额及类别看达到《建造业付款保障条例》的适用门槛？假设各合约均无其他豁免。",
+      "en": "On value and category alone, which main contract meets the lecture’s security-of-payment threshold? Assume no other exclusion applies.",
+      "choices": [
+        [
+          "供应相关建材，合约值 50 万港元",
+          "Related construction materials worth HK$500,000"
+        ],
+        [
+          "建造工程，合约值 450 万港元",
+          "Construction work worth HK$4.5 million"
+        ],
+        [
+          "建造工程，合约值 490 万港元",
+          "Construction work worth HK$4.9 million"
+        ],
+        [
+          "相关服务，合约值 49 万港元",
+          "Related services worth HK$490,000"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "相关货品或服务门槛为 50 万港元，建造工程门槛为 500 万港元，两项均包含临界金额。",
+        "The inclusive thresholds are HK$500,000 for related goods or services and HK$5 million for construction work."
+      ]
+    },
+    {
+      "topic": "工程付款审裁 / Payment adjudication",
+      "pages": "70",
+      "zh": "一份已受条例涵盖的主合约下，有一份价值 20 万港元的合资格分包合约。金额如何影响该分包？",
+      "en": "A qualifying HK$200,000 subcontract sits under a covered main contract. How does its value affect coverage?",
+      "choices": [
+        [
+          "分包必须另达 500 万港元",
+          "The subcontract must separately reach HK$5 million"
+        ],
+        [
+          "只要低于主合约一半金额就会获豁免",
+          "It is exempt whenever worth less than half the main contract"
+        ],
+        [
+          "主合约受涵盖时，该分包无独立金额门槛",
+          "There is no separate value threshold for that subcontract"
+        ],
+        [
+          "分包必须另达 50 万港元",
+          "The subcontract must separately reach HK$500,000"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "讲义指出，受涵盖主合约下的分包合约，不论金额大小均可受涵盖。",
+        "The lecture states that subcontracts under covered main contracts are covered regardless of their value."
+      ]
+    },
+    {
+      "topic": "工程付款审裁 / Payment adjudication",
+      "pages": "71",
+      "zh": "依讲义时间线，申索于第 0 日递交，付款方到第 30 日仍没有回应。示例中何时可发出审裁通知？",
+      "en": "In the slide timeline, a payment claim is served on day 0 and no response is served by day 30. What is the example notice window?",
+      "choices": [
+        [
+          "第 61–88 日",
+          "Days 61–88"
+        ],
+        [
+          "第 31–58 日",
+          "Days 31–58"
+        ],
+        [
+          "第 31–85 个工作日",
+          "Working days 31–85"
+        ],
+        [
+          "第 1–28 日",
+          "Days 1–28"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "没有回应的情形对应随后 28 天。第 61–88 日属于已确认金额到期未付的另一种情形。",
+        "The no-response example uses the next 28 days. Days 61–88 concern the separate example of an admitted amount remaining unpaid."
+      ]
+    },
+    {
+      "topic": "工程付款审裁 / Payment adjudication",
+      "pages": "71",
+      "zh": "按讲义图示，审裁员通常从哪个时点起计 55 个工作日作决定？",
+      "en": "In the lecture diagram, what starts the adjudicator’s usual 55-working-day period for determination?",
+      "choices": [
+        [
+          "审裁员获委任之日",
+          "The date of the adjudicator’s appointment"
+        ],
+        [
+          "付款回应期限届满之日",
+          "Expiry of the payment response deadline"
+        ],
+        [
+          "首次发出付款申索之日",
+          "The date of the original payment claim"
+        ],
+        [
+          "合约工程动工之日",
+          "The date construction starts"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "提名机构的委任期限和审裁员作决定的期限分别起算，后者自委任起计算。",
+        "The appointment deadline and decision deadline have different starting points. The latter runs from appointment."
+      ]
+    },
+    {
+      "topic": "调解 / Mediation",
+      "pages": "73–74, 77–78",
+      "zh": "调解员已协助双方澄清争点并提出方案，但其中一方不接受和解条件。谁有权决定是否和解？",
+      "en": "A mediator helps identify issues and develop options, but one party rejects the proposed terms. Who decides whether to settle?",
+      "choices": [
+        [
+          "提出和解条件的一方",
+          "The party proposing the terms"
+        ],
+        [
+          "争议双方",
+          "The disputing parties"
+        ],
+        [
+          "调解员单方面决定",
+          "The mediator alone"
+        ],
+        [
+          "主持个别会面的律师",
+          "The lawyer conducting the private meeting"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "调解员促进沟通和谈判。协议必须建基于当事人的自愿同意。",
+        "The mediator facilitates communication and negotiation. Settlement requires the parties’ voluntary agreement."
+      ]
+    },
+    {
+      "topic": "调解 / Mediation",
+      "pages": "75",
+      "zh": "双方拟依据「同意」这一例外披露调解通讯，且该通讯由第三人作出。讲义所列第 8(2)(a) 条要求谁同意？",
+      "en": "Parties seek disclosure by consent of a mediation communication made by a third person. Whose consent is required under the cited section 8(2)(a)?",
+      "choices": [
+        [
+          "只有作出通讯的第三人",
+          "Only the third-person maker"
+        ],
+        [
+          "只须调解员与一名当事人",
+          "Only the mediator and one party"
+        ],
+        [
+          "所有当事人、所有调解员及作出该通讯的第三人",
+          "All parties, all mediators and the third-person maker"
+        ],
+        [
+          "只有拟披露的一方及其律师",
+          "Only the disclosing party and its lawyer"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "采用此同意例外时，须同时满足各方、调解员及适用的第三方发言人的同意条件。",
+        "Using this consent exception requires the parties’ and mediators’ consent, plus that of the third-person maker where applicable."
+      ]
+    },
+    {
+      "topic": "调解 / Mediation",
+      "pages": "76",
+      "zh": "双方在真正的和解磋商中提出让步。「无损权利」原则通常有何作用？",
+      "en": "Parties make concessions during genuine settlement negotiations. What does “without prejudice” ordinarily protect?",
+      "choices": [
+        [
+          "令双方自始失去提出索偿的资格",
+          "It removes both parties’ ability to bring any claim"
+        ],
+        [
+          "使磋商建议自动成为仲裁裁决",
+          "It turns proposals automatically into an arbitral award"
+        ],
+        [
+          "使一方可公开另一方所有机密资料",
+          "It lets one party publish all the other party’s confidential information"
+        ],
+        [
+          "防止磋商让步被用作承认法律责任的证据",
+          "It protects negotiating concessions from use as admissions of liability"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "该原则使双方能够坦诚探索和解。讲义以 Poon v Poon 说明对磋商内容的保护。",
+        "The principle facilitates candid settlement discussions. Poon v Poon illustrates protection of those communications."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "80–82",
+      "zh": "双方希望由具行业经验的独立第三方听取证据并作有约束力的决定。哪项最符合？",
+      "en": "Parties want an independent industry specialist to hear evidence and make a binding decision. Which process best fits?",
+      "choices": [
+        [
+          "双方法务部门之间的谈判",
+          "Negotiation between in-house legal teams"
+        ],
+        [
+          "仲裁",
+          "Arbitration"
+        ],
+        [
+          "由调解员主持的和解会谈",
+          "Mediator-led settlement talks"
+        ],
+        [
+          "无决策权的独立协调会议",
+          "Independent facilitation without decision-making power"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "仲裁庭根据争议和证据作出裁决。调解中，结果取决于双方能否达成协议。",
+        "An arbitral tribunal determines the dispute by award. In mediation, the outcome depends on the parties reaching agreement."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "83–84",
+      "zh": "当事人拟采用 HKIAC 示范条款。哪组事项最应明确写入仲裁安排？",
+      "en": "Parties plan to use the HKIAC model clause. Which set of matters should their arbitration arrangements specify?",
+      "choices": [
+        [
+          "开庭地址、会议餐饮及酒店费用",
+          "Hearing address, catering and hotel costs"
+        ],
+        [
+          "争议范围、适用规则、仲裁地、仲裁员人数及程序语言",
+          "Scope, rules, seat, number of arbitrators and language"
+        ],
+        [
+          "未来裁决金额、胜诉方及证人名单",
+          "Future award amount, winning party and witnesses"
+        ],
+        [
+          "诉讼上诉法院、陪审员人数及传票格式",
+          "Appellate court, jury size and summons format"
+        ]
+      ],
+      "key": 1,
+      "explain": [
+        "示范条款明确哪些争议交付仲裁以及程序如何组织，也可明确仲裁条款的适用法律。",
+        "The model clause defines the disputes referred and the procedural framework. It also provides for the law governing the arbitration clause."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "85–87",
+      "zh": "拟任仲裁员本人就是争议一方。按讲义所列 IBA 指引，此情况属于哪类？",
+      "en": "The proposed arbitrator is a party to the dispute. Which IBA category applies in the lecture?",
+      "choices": [
+        [
+          "绿色清单",
+          "Green List"
+        ],
+        [
+          "可放弃红色清单",
+          "Waivable Red List"
+        ],
+        [
+          "不可放弃红色清单",
+          "Non-waivable Red List"
+        ],
+        [
+          "橙色清单",
+          "Orange List"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "同一人既是当事人又作裁决者，属于指引中最严重的身份冲突。",
+        "Identity between a party and the decision-maker is a fundamental conflict in the Non-waivable Red List."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "88–89",
+      "zh": "仲裁员两年前曾代理一方处理无关事务，关系已结束。按讲义所引 IBA 示例，该情况通常需要什么处理？",
+      "en": "An arbitrator represented one party in an unrelated matter two years ago. The relationship has ended. What normally follows in the cited IBA example?",
+      "choices": [
+        [
+          "属于不可放弃红色清单，必须拒绝委任",
+          "Non-waivable Red List, requiring refusal"
+        ],
+        [
+          "只要任何一方知情，就可免除向另一方披露",
+          "One party’s knowledge dispenses with disclosure to the other"
+        ],
+        [
+          "属于绿色清单，一律无须披露",
+          "Green List, with no disclosure needed"
+        ],
+        [
+          "属于橙色清单，应披露",
+          "Orange List, requiring disclosure"
+        ]
+      ],
+      "key": 3,
+      "explain": [
+        "讲义把过去三年内此类已结束的代理关系作为橙色清单例子，供当事人评估。",
+        "The lecture lists such past representation within three years as an Orange List circumstance for the parties to evaluate."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "83, 94",
+      "zh": "仲裁庭拟采纳一方新提交的关键证据，但另一方尚无机会回应。按平等待遇原则，应怎样处理？",
+      "en": "The tribunal plans to rely on important new evidence from one side. The other has had no chance to respond. What does equal treatment require?",
+      "choices": [
+        [
+          "只在另一方能提交同等数量文件时听取回应",
+          "Hear a response only if it has an equal number of documents"
+        ],
+        [
+          "为节省费用而立即作裁决",
+          "Make the award immediately to save expense"
+        ],
+        [
+          "给另一方合理机会回应，再作裁决",
+          "Give the other party a reasonable opportunity to respond before deciding"
+        ],
+        [
+          "由提交证据的一方决定是否容许对方回应",
+          "Ask the submitting party to decide whether a response is allowed"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "第 18 条的平等待遇要求双方有合理机会陈述和处理对方案情。",
+        "The Article 18 principle gives both parties a reasonable opportunity to present their case and address the opposing case."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "95",
+      "zh": "三名仲裁员中只有两人签署书面裁决。按讲义，多数签署何时可满足签署要求？",
+      "en": "Two of three arbitrators sign a written award. When can majority signature satisfy the signing requirement in the lecture?",
+      "choices": [
+        [
+          "只要第三名仲裁员没有参与聆讯",
+          "Whenever the third arbitrator missed the hearing"
+        ],
+        [
+          "只要裁决先以口头形式宣布",
+          "Whenever the award was announced orally first"
+        ],
+        [
+          "裁决中说明缺少第三人签名的理由",
+          "The award states the reason for the omitted signature"
+        ],
+        [
+          "当事人已放弃所有司法救济",
+          "The parties have waived all court remedies"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "多数签署须交代漏签理由。书面裁决还应满足日期、仲裁地及送达等要求。",
+        "Majority signature requires the omission to be explained. Separate formalities cover the date, seat and delivery."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "90–92, 96",
+      "zh": "一方拟在仲裁地申请撤销裁决。讲义所述的一般期限为何？",
+      "en": "A party seeks to set aside an award at the seat. What ordinary time limit does the lecture give?",
+      "choices": [
+        [
+          "自委任仲裁员起 55 个工作日",
+          "55 working days from appointment"
+        ],
+        [
+          "自开庭起三个月",
+          "Three months from the start of the hearing"
+        ],
+        [
+          "自收到裁决起三个月",
+          "Three months from receipt of the award"
+        ],
+        [
+          "自对方申请执行起 28 天",
+          "28 days from the enforcement application"
+        ]
+      ],
+      "key": 2,
+      "explain": [
+        "示范法第 34(3) 条的一般起算点是收到裁决之日。",
+        "Under Model Law Article 34(3), the ordinary period runs from receipt of the award."
+      ]
+    },
+    {
+      "topic": "仲裁 / Arbitration",
+      "pages": "90–92",
+      "zh": "一方在执行地反对承认或执行裁决，理由是裁决已在仲裁地被撤销。哪项条文与救济相符？",
+      "en": "At the place of enforcement, a party relies on the award having been set aside at the seat. Which provision and remedy fit?",
+      "choices": [
+        [
+          "第 36 条，申请拒绝承认或执行",
+          "Article 36, refusal of recognition or enforcement"
+        ],
+        [
+          "第 18 条，请求法院重审所有事实",
+          "Article 18, asking the court to rehear every fact"
+        ],
+        [
+          "第 34 条，请执行地法院作为仲裁地法院撤销裁决",
+          "Article 34, asking the enforcing court to set aside as the court of the seat"
+        ],
+        [
+          "第 11 条，请求重新委任全部仲裁员",
+          "Article 11, requesting appointment of an entirely new tribunal"
+        ]
+      ],
+      "key": 0,
+      "explain": [
+        "第 36 条处理执行地的抗辩，包括裁决在仲裁地已被撤销或暂停。第 34 条涉及向仲裁地法院申请撤销。",
+        "Article 36 governs resistance to enforcement, including an award set aside or suspended at the seat. Article 34 concerns setting aside at the seat."
+      ]
+    }
+  ]
+]
+</script>
+<script>
+"use strict";
+const banks = JSON.parse(document.getElementById("question-data").textContent);
+const filenames = ["Week 13 – Revision (Part 1)", "CSE40419 – Class 13 Revision (Part 2)"];
+const letters = "ABCD";
+const el = id => document.getElementById(id);
+const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const allIds = bank => bank.map((_, i) => i);
+const empty = () => ({at:0, answers:{}, mode:"study", review:{ids:[],at:0,answers:{}}});
+const keyFor = p => "cse40419.quiz.v1.part." + (p+1);
+const optionIndex = v => Number.isInteger(v) && v >= 0 && v < 4;
+let writable = true;
+function read(key) {
+  try { return localStorage.getItem(key); } catch { writable = false; return null; }
+}
+function write(key,value) {
+  try { localStorage.setItem(key,value); } catch { writable = false; }
+}
+function validAnswers(data, ids) {
+  const result = {};
+  for (const id of ids) if (optionIndex(data?.[id])) result[id] = data[id];
+  return result;
+}
+function loadPart(p) {
+  let raw;
+  try { raw = JSON.parse(read(keyFor(p))); } catch { return empty(); }
+  if (!raw || typeof raw !== "object") return empty();
+  const s = empty(), ids = allIds(banks[p]);
+  s.at = ids.includes(raw.at) ? raw.at : 0;
+  s.answers = validAnswers(raw.answers,ids);
+  const r = raw.review;
+  if (Array.isArray(r?.ids)) {
+    s.review.ids = [...new Set(r.ids.filter(id => ids.includes(id) && optionIndex(s.answers[id]) && s.answers[id] !== banks[p][id].key))];
+    s.review.answers = validAnswers(r.answers,s.review.ids);
+    s.review.at = Number.isInteger(r.at) && r.at >= 0 && r.at < s.review.ids.length ? r.at : 0;
+  }
+  if (["study","score"].includes(raw.mode) || (s.review.ids.length && ["review","reviewScore"].includes(raw.mode))) s.mode = raw.mode;
+  return s;
+}
+const states = [loadPart(0),loadPart(1)];
+let part = 0;
+let language = read("cse40419.quiz.language");
+if (!["both","zh","en"].includes(language)) language = "both";
+el("language").value = language;
+const state = () => states[part];
+const bank = () => banks[part];
+const reviewing = () => ["review","reviewScore"].includes(state().mode);
+const summary = () => ["score","reviewScore"].includes(state().mode);
+const active = () => reviewing() ? state().review : state();
+const ids = () => reviewing() ? state().review.ids : allIds(bank());
+const wrongIds = () => allIds(bank()).filter(i => optionIndex(state().answers[i]) && state().answers[i] !== bank()[i].key);
+const save = () => write(keyFor(part),JSON.stringify(state()));
+function moveFocus() {
+  const title = el("questionTitle");
+  if (!title) return;
+  title.focus({preventScroll:true});
+  const top = el("quiz").getBoundingClientRect().top;
+  if (top < 0 || top > window.innerHeight * .65) el("quiz").scrollIntoView({block:"start"});
+}
+function navigate(index) {
+  state().mode = reviewing() ? "review" : "study";
+  active().at = index;
+  save(); render(); moveFocus();
+}
+function showScore() {
+  state().mode = reviewing() ? "reviewScore" : "score";
+  save(); render(); moveFocus();
+}
+function startReview() {
+  const missed = wrongIds();
+  if (!missed.length) return;
+  state().review = {ids:missed, at:0, answers:{}};
+  state().mode = "review";
+  save(); render(); moveFocus();
+}
+function goMain() {
+  state().mode = "study"; save(); render(); moveFocus();
+}
+function tally(list,answers) {
+  const answered = list.filter(id => optionIndex(answers[id]));
+  return {done:answered.length, right:answered.filter(id => bank()[id].key === answers[id]).length};
+}
+function renderRail() {
+  const group = ids(), answers = active().answers, n = tally(group,answers);
+  el("railMode").textContent = reviewing() ? "RETRY" : "PART 0" + (part+1);
+  el("progressNum").textContent = n.done+" / "+group.length;
+  el("progressCaption").textContent = "已作答";
+  el("meterFill").style.width = (n.done/group.length*100)+"%";
+  el("map").innerHTML = group.map((id,i) => {
+    const mark = !optionIndex(answers[id]) ? "" : answers[id] === bank()[id].key ? "ok" : "wrong";
+    const label = mark === "ok" ? "正确" : mark === "wrong" ? "错误" : "未作答";
+    return '<button type="button" class="'+mark+'" data-index="'+i+'" aria-label="本卷第 '+(id+1)+' 题，'+label+'" aria-current="'+(!summary() && i === active().at)+'">'+String(id+1).padStart(2,"0")+"</button>";
+  }).join("");
+  const wrong = wrongIds().length, reviewBtn = el("reviewBtn");
+  reviewBtn.textContent = reviewing() ? "返回本卷练习" : "错题重练 (" + wrong + ")";
+  reviewBtn.disabled = !reviewing() && !wrong;
+  el("scoreBtn").textContent = reviewing() ? "重练成绩 ↗" : "本卷成绩 ↗";
+  el("storageNote").textContent = writable ? "进度自动保存在当前浏览器。" : "浏览器存储不可用，本次答题仍可继续。";
+}
+function pair(zh,en) {
+  if (zh === en) return '<span>'+esc(zh)+'</span>';
+  return '<span class="zh local-zh">'+esc(zh)+'</span><span class="english local-en" lang="en">'+esc(en)+'</span>';
+}
+function question() {
+  const a = active(), group = ids(), idx = a.at, id = group[idx], q = bank()[id];
+  const answer = a.answers[id], locked = optionIndex(answer), right = answer === q.key;
+  const head = language === "en" ? '<h2 id="questionTitle" tabindex="-1" class="en-heading" lang="en">'+esc(q.en)+'</h2>' : '<h2 id="questionTitle" tabindex="-1">'+esc(q.zh)+'</h2><p class="english local-en" lang="en">'+esc(q.en)+'</p>';
+  const opts = q.choices.map(([zh,en],k) => {
+    const style = locked && k === q.key ? "correct" : locked && k === answer ? "incorrect" : "";
+    const flag = style === "correct" ? "✓ 正解" : style === "incorrect" ? "× 误选" : "";
+    return '<label class="option '+style+'"><input class="sr" type="radio" name="answer" value="'+k+'" '+(locked?'disabled ':'')+(k===answer?'checked':'')+'><span class="letter" aria-hidden="true">'+letters[k]+'</span><span>'+pair(zh,en)+'</span>'+(flag?'<span class="flag">'+flag+'</span>':'')+'</label>';
+  }).join("");
+  let feedback = "";
+  if (locked) feedback = '<div class="feedback '+(right?"":"bad")+'" id="feedback" role="status" tabindex="-1"><b>'+(right?"回答正确":"回答错误")+' · 正确答案 '+letters[q.key]+'</b><p class="local-zh">'+esc(q.explain[0])+'</p><p class="english local-en" lang="en">'+esc(q.explain[1])+'</p><span class="source">讲义出处 / Source　Part '+(part+1)+', pp. '+esc(q.pages)+'</span></div>';
+  const allDone = tally(group,a.answers).done === group.length;
+  const last = idx === group.length-1;
+  const label = locked ? (last ? (allDone?"查看成绩":"继续未答题")+" →" : "下一题 →") : "提交答案";
+  el("quiz").innerHTML = '<div class="topline"><span class="pos">'+(reviewing()?"错题重练　":"")+'Q '+String(id+1).padStart(2,"0")+' / 35</span><span class="topic">'+esc(q.topic)+'</span></div><div class="prompt">'+head+'</div><fieldset class="options"><legend class="sr">单选答案 / Choose one answer</legend>'+opts+'</fieldset>'+feedback+'<div class="question-actions"><button class="light" id="prev" '+(idx===0?"disabled":"")+'>← 上一题</button><button class="primary" id="submit" '+(locked?"":"disabled")+'>'+label+'</button></div>';
+  el("prev").onclick = () => navigate(idx-1);
+  const next = el("submit");
+  if (locked) {
+    next.onclick = () => last ? (allDone ? showScore() : navigate(group.findIndex(i=>!optionIndex(a.answers[i])))) : navigate(idx+1);
+  } else {
+    el("quiz").querySelector("fieldset").onchange = () => { next.disabled = false; };
+    next.onclick = () => {
+      const checked = el("quiz").querySelector("input:checked");
+      if (!checked) return;
+      a.answers[id] = Number(checked.value); save(); render();
+      const fb = el("feedback"); fb.focus({preventScroll:true});
+      if (fb.getBoundingClientRect().bottom > window.innerHeight) fb.scrollIntoView({block:"nearest"});
+    };
+  }
+}
+function results() {
+  const group = ids(), a = active(), n = tally(group,a.answers);
+  const topics = [...new Set(group.map(id=>bank()[id].topic))];
+  const rows = topics.map(topic => {
+    const relevant = group.filter(id=>bank()[id].topic===topic);
+    const t = tally(relevant,a.answers);
+    return '<li><span>'+esc(topic)+'</span><span>'+t.right+' / '+relevant.length+'</span></li>';
+  }).join("");
+  const missing = group.length-n.done;
+  el("quiz").innerHTML = '<div class="summary"><div class="pos">PART 0'+(part+1)+'</div><h2 id="questionTitle" tabindex="-1">'+(reviewing()?"错题重练成绩":"本卷成绩")+'</h2><p class="big">'+n.right+' / '+group.length+'</p><p>答对 '+n.right+' 题　答错 '+(n.done-n.right)+' 题　未答 '+missing+' 题</p><h3>各主题得分</h3><ul class="statslist">'+rows+'</ul><div class="result-actions"><button class="primary" id="continue">'+(missing?"继续未答题":"查看作答")+'</button>'+(wrongIds().length?'<button class="light" id="retry">重练错题 ('+wrongIds().length+')</button>':'')+(!reviewing()?'<button class="light" id="reset">重做本卷</button>':'')+'</div></div>';
+  el("continue").onclick = () => navigate(missing ? group.findIndex(id=>!optionIndex(a.answers[id])) : 0);
+  if (el("retry")) el("retry").onclick = startReview;
+  if (el("reset")) el("reset").onclick = () => el("resetDialog").showModal();
+}
+function render() {
+  document.body.dataset.lang = language;
+  for (let p=0;p<2;p++) el("set"+p).setAttribute("aria-current",String(p===part));
+  el("sourceName").textContent = filenames[part];
+  summary() ? results() : question();
+  renderRail();
+}
+function followHash() {
+  part = location.hash === "#part-2" ? 1 : 0;
+  render();
+}
+el("map").onclick = event => {
+  const b = event.target.closest("button[data-index]"); if (b) navigate(Number(b.dataset.index));
+};
+el("language").onchange = event => { language = event.target.value; write("cse40419.quiz.language",language); render(); };
+el("reviewBtn").onclick = () => reviewing() ? goMain() : startReview();
+el("scoreBtn").onclick = showScore;
+el("cancelReset").onclick = () => el("resetDialog").close();
+el("confirmReset").onclick = () => { states[part]=empty(); save(); el("resetDialog").close(); render(); moveFocus(); };
+window.addEventListener("hashchange",followHash);
+followHash();
+
+// Section drawing of a cable-stayed crossing, scaled to the header.
+function drawBridge() {
+  const canvas = el("bridge"), w = canvas.clientWidth, h = canvas.clientHeight;
+  if (!w || !h) return;
+  const scale = Math.min(window.devicePixelRatio || 1,2);
+  canvas.width = w*scale; canvas.height=h*scale;
+  const c=canvas.getContext("2d"); if(!c) return;
+  c.scale(scale*w/600,scale*h/165);
+  function line(points,colour,width=1) {
+    c.beginPath(); c.strokeStyle=colour; c.lineWidth=width;
+    points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y)); c.stroke();
+  }
+  for(let x=20;x<601;x+=24) line([[x,0],[x,165]],"#204743",.65);
+  for(let y=9;y<165;y+=24) line([[0,y],[600,y]],"#204743",.65);
+  const deck=x=>125-x*.035;
+  for(const [x,y,span] of [[402,24,151],[152,57,94]]) {
+    for(let i=1;i<=8;i++) {
+      const anchor=y+i*3.1;
+      for(const direction of [-1,1]) {
+        const end=x+direction*(9-i)*span/8;
+        line([[x,anchor],[end,deck(end)]],"#88a99b",.85);
+      }
+    }
+    line([[x-6,deck(x)+20],[x-2,y],[x+2,y],[x+6,deck(x)+20]],"#d8dabe",1.7);
+    line([[x-11,deck(x)+19],[x+11,deck(x)+19]],"#d8dabe",2);
+  }
+  line([[-3,deck(-3)],[605,deck(605)]],"#ef9860",2.7);
+  line([[-3,deck(-3)+5],[605,deck(605)+5]],"#c3cdb4",1);
+  for(const x of [54,265,530]) line([[x,deck(x)+5],[x,145]],"#83a496",1.4);
+  for(const [x,y,length] of [[22,149,127],[191,147,88],[331,145,161],[487,151,93],[108,156,95],[256,154,109]]) line([[x,y],[x+length,y-1]],"#50766a",.7);
+}
+drawBridge();
+if ("ResizeObserver" in window) new ResizeObserver(drawBridge).observe(el("bridge"));
+else window.addEventListener("resize",drawBridge);
+
+</script>
+</body></html>
