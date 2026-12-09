@@ -1,41 +1,41 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#143d3b">
-<title>CSE40419 工程师与社会 · 双语选择题</title>
+<title>CSE40419 · Engineers in Society Practice</title>
 <style>
 :root{--ink:#173b38;--green:#215a50;--accent:#b74b29;--paper:#f4f3ed;--line:#d6d9cf;--muted:#566961;--white:#fffefa;--mono:"SFMono-Regular",Consolas,monospace;--sans:"Inter","Microsoft YaHei","PingFang SC",sans-serif;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans)}button,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b75a32;outline-offset:3px}.wrap{max-width:1160px;margin:auto;padding:0 38px}.mast{background:#fafaf5;border-bottom:1px solid var(--line)}.bar,.brand,.language{display:flex;align-items:center}.bar{justify-content:space-between;min-height:55px}.brand{gap:11px}.brand b,.part,.count,.progressline b,.pos,#railMode,footer span:first-child{font-family:var(--mono)}.brand b{letter-spacing:.045em;font-size:17px}.mark{display:flex;gap:3px;width:26px;height:23px;align-items:flex-end;transform:skew(-18deg)}.mark i{width:5px;background:var(--green);height:57%}.mark i:nth-child(2){height:96%}.mark i:nth-child(3){height:75%;background:var(--accent)}.mast-text{border-left:1px solid var(--line);padding-left:12px;font-size:13px;color:var(--muted)}.language{gap:8px;font-size:12px;color:var(--muted)}select{border:1px solid var(--line);border-radius:4px;background:var(--white);padding:4px 7px;font-size:13px}
-.hero{background:#143d3b;color:#f9f7eb;overflow:hidden}.hero-inner{position:relative;min-height:161px;display:flex;align-items:center}.hero-inner>div{position:relative;z-index:1}.hero h1{letter-spacing:.055em;font-size:clamp(32px,4.2vw,51px);line-height:1.16;margin:0}.hero p{margin:6px 0 0;color:#dbd9af;font:italic 25px/1.2 var(--serif)}#bridge{position:absolute;inset:0 0 0 auto;height:100%;width:54%;pointer-events:none}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans)}button,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b75a32;outline-offset:3px}.wrap{max-width:1160px;margin:auto;padding:0 38px}.mast{background:#fafaf5;border-bottom:1px solid var(--line)}.bar,.brand{display:flex;align-items:center}.bar{justify-content:space-between;min-height:55px}.brand{gap:11px}.brand b,.part,.count,.progressline b,.pos,#railMode,footer span:first-child{font-family:var(--mono)}.brand b{letter-spacing:.045em;font-size:17px}.mark{display:flex;gap:3px;width:26px;height:23px;align-items:flex-end;transform:skew(-18deg)}.mark i{width:5px;background:var(--green);height:57%}.mark i:nth-child(2){height:96%}.mark i:nth-child(3){height:75%;background:var(--accent)}.mast-text{border-left:1px solid var(--line);padding-left:12px;font-size:13px;color:var(--muted)}
+.hero{background:#143d3b;color:#f9f7eb;overflow:hidden}.hero-inner{position:relative;min-height:161px;display:flex;align-items:center}.hero-inner>div{position:relative;z-index:1}.hero h1{font-family:var(--serif);letter-spacing:-.025em;font-size:clamp(32px,4.2vw,51px);line-height:1.16;margin:0}.hero p{margin:6px 0 0;color:#dbd9af;font:italic 25px/1.2 var(--serif)}#bridge{position:absolute;inset:0 0 0 auto;height:100%;width:54%;pointer-events:none}
 .packs{display:grid;grid-template-columns:1fr 1fr;margin:22px 0 20px;border:1px solid var(--line);background:var(--white);border-radius:6px;overflow:hidden}.packs a{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 17px;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent}.packs a+a{border-left:1px solid var(--line)}.packs a:hover{background:#f1f4ec}.packs a[aria-current=true]{border-bottom-color:var(--green);background:#e8eee5;color:var(--ink)}.part{font-size:11px;font-weight:700;letter-spacing:.07em;color:var(--green)}.count{margin-left:auto;font-size:12px;white-space:nowrap}.packs strong{font-size:15px}
-.work{display:grid;grid-template-columns:minmax(0,1fr) 285px;align-items:start;gap:20px}.sheet,.rail{border:1px solid var(--line);border-radius:6px;background:var(--white)}.sheet{padding:25px 29px 21px;min-width:0}.rail{padding:21px 19px;background:#f9faf3}.topline,.rail-title,.question-actions,.rail-tools,.dialog-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}.topline{flex-wrap:wrap;gap:4px 10px}.topic{font-size:12px;font-weight:700;color:var(--green)}.pos{font-size:12px;letter-spacing:.05em;color:var(--accent);font-weight:700}.prompt{margin:16px 0 17px}.prompt h2{font-size:clamp(20px,2.1vw,25px);letter-spacing:-.015em;line-height:1.48;margin:0;font-weight:700}.english{font-family:var(--serif);color:#495c55;font-size:16px;line-height:1.38}.prompt .english{margin:6px 0 0;font-size:17px}.options{margin:0;padding:0;border:0;display:grid;gap:8px;min-width:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}.option{position:relative;display:flex;align-items:center;gap:12px;padding:10px 13px;border:1px solid #cbd3ca;border-radius:5px;background:var(--white);cursor:pointer;min-width:0}.option:hover:has(input:enabled){border-color:var(--green);background:#f4f7ef}.option:has(input:checked){background:#eff4e9;border-color:var(--green)}.option:has(input:focus-visible){outline:3px solid #b75a32;outline-offset:2px}.option:has(input:disabled){cursor:default}.letter{display:grid;place-items:center;min-width:28px;height:28px;font:600 13px var(--mono);border:1px solid #cdd5c9;border-radius:3px;color:var(--green)}.option .english{display:block;font-size:15px}.option .zh{display:block}.option.correct{background:#e9f2e4;border-color:#72a185}.option.incorrect{background:#faf0e9;border-color:#bc795b}.option.correct .letter{background:#23604c;color:white;border-color:transparent}.option.incorrect .letter{background:#a7472b;color:white;border-color:transparent}.flag{margin-left:auto;white-space:nowrap;font-size:12px;font-weight:700}.incorrect .flag{color:#983a22}.question-actions{margin-top:18px;flex-wrap:wrap}.primary,.light,dialog button{min-height:40px;padding:8px 15px;border-radius:4px;font-weight:700;font-size:14px}.primary{background:var(--ink);color:#fff;border:1px solid var(--ink)}.primary:hover:enabled{background:var(--green)}.primary:disabled{background:#dce3d8;color:#637266;border-color:#d6ddd3}.light{background:transparent;border:1px solid var(--line)}.light:disabled{opacity:.4}.feedback{border-left:3px solid var(--green);margin:16px 0 0;background:#f0f4eb;padding:12px 15px}.feedback.bad{border-color:var(--accent);background:#faf1e9}.feedback b{display:block}.feedback p{margin:5px 0}.source,.small{font-size:12px}.source{color:var(--muted);display:block;margin-top:8px}.muted{color:var(--muted)}.rail-title h2,dialog h2{margin:0;font-size:19px}.rail-title span{color:var(--muted);font-size:11px}.progressline{display:flex;gap:9px;align-items:baseline;margin-top:12px}.progressline b{font-size:30px;line-height:1.35;letter-spacing:-.055em}.progressline small{color:var(--muted)}.meter{height:4px;background:#dfe5d9;margin:9px 0 18px}.meter>div{height:100%;background:var(--green);transition:width .2s}.map{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.map button{display:grid;place-items:center;padding:0;min-height:30px;font:12px var(--mono);color:#4b5c52;border:1px solid var(--line);border-radius:3px;background:#fffefa}.map button.ok,.legend .yes{background:#ddebdc;color:#235d44}.map button.wrong,.legend .no{background:#f3e1d6;color:#98442b}.map button[aria-current=true]{outline:2px solid var(--ink);outline-offset:0;font-weight:bold}.legend{display:flex;gap:12px;color:var(--muted);font-size:11px;margin:13px 0 20px}.legend span{display:inline-flex;align-items:center;gap:4px}.legend i{display:grid;place-items:center;width:13px;height:13px;font:normal 10px var(--mono);border:1px solid var(--line);border-radius:2px}.rail-tools{border-top:1px solid var(--line);padding-top:13px;flex-wrap:wrap}.rail-tools button{border:0;background:transparent;padding:4px 0;color:var(--green);font-weight:700;font-size:13px}.rail-tools button:disabled{color:#727c70}.small{margin:10px 0 0}.summary h2{font-size:25px;margin:8px 0}.summary .big{font:700 48px var(--mono);color:var(--green);margin:12px 0 2px}.statslist{margin:16px 0 20px;padding:0;list-style:none}.statslist li{display:flex;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}.statslist span:last-child{font-family:var(--mono);white-space:nowrap}.result-actions{display:flex;gap:8px;flex-wrap:wrap}footer{display:flex;justify-content:space-between;gap:15px;margin:22px 0 16px;padding-top:11px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}dialog{background:var(--white);color:var(--ink);max-width:min(390px,90vw);border:1px solid var(--line);border-radius:6px;padding:20px}dialog::backdrop{background:#11252273}body[data-lang=zh] .local-en,body[data-lang=en] .local-zh{display:none}.prompt h2.en-heading{color:var(--ink);font:700 25px/1.35 var(--serif)}.options:disabled .option{cursor:default}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 285px;align-items:start;gap:20px}.sheet,.rail{border:1px solid var(--line);border-radius:6px;background:var(--white)}.sheet{padding:25px 29px 21px;min-width:0}.rail{padding:21px 19px;background:#f9faf3}.topline,.rail-title,.question-actions,.rail-tools,.dialog-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}.topline{flex-wrap:wrap;gap:4px 10px}.topic{font-size:12px;font-weight:700;color:var(--green)}.pos{font-size:12px;letter-spacing:.05em;color:var(--accent);font-weight:700}.prompt{margin:16px 0 17px}.prompt h2{font-size:clamp(20px,2.1vw,25px);letter-spacing:-.015em;line-height:1.48;margin:0;font-weight:700}.english{font-family:var(--serif);color:#495c55;font-size:16px;line-height:1.38}.prompt .english{margin:6px 0 0;font-size:17px}.options{margin:0;padding:0;border:0;display:grid;gap:8px;min-width:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}.option{position:relative;display:flex;align-items:center;gap:12px;padding:10px 13px;border:1px solid #cbd3ca;border-radius:5px;background:var(--white);cursor:pointer;min-width:0}.option:enabled:hover{border-color:var(--green);background:#f4f7ef}.letter{flex-shrink:0;display:grid;place-items:center;min-width:28px;height:28px;font:600 13px var(--mono);border:1px solid #cdd5c9;border-radius:3px;color:var(--green)}.option{width:100%;text-align:left;min-height:48px}.option:disabled{opacity:1;cursor:default;color:var(--ink)}.translation{display:block;color:var(--muted);font:14px/1.55 var(--sans);margin:4px 0 0}.prompt .translation{font-size:16px}.answer-hint{font-size:13px;color:var(--muted);margin:0 0 10px}.option.correct{background:#e9f2e4;border-color:#72a185}.option.incorrect{background:#faf0e9;border-color:#bc795b}.option.correct .letter{background:#23604c;color:white;border-color:transparent}.option.incorrect .letter{background:#a7472b;color:white;border-color:transparent}.flag{margin-left:auto;white-space:nowrap;font-size:12px;font-weight:700}.incorrect .flag{color:#983a22}.question-actions{margin-top:18px;flex-wrap:wrap}.primary,.light,dialog button{min-height:40px;padding:8px 15px;border-radius:4px;font-weight:700;font-size:14px}.primary{background:var(--ink);color:#fff;border:1px solid var(--ink)}.primary:hover:enabled{background:var(--green)}.primary:disabled{background:#dce3d8;color:#637266;border-color:#d6ddd3}.light{background:transparent;border:1px solid var(--line)}.light:disabled{opacity:.4}.feedback{border-left:3px solid var(--green);margin:16px 0 0;background:#f0f4eb;padding:12px 15px}.feedback.bad{border-color:var(--accent);background:#faf1e9}.feedback b{display:block}.feedback p{margin:5px 0}.source,.small{font-size:12px}.source{color:var(--muted);display:block;margin-top:8px}.muted{color:var(--muted)}.rail-title h2,dialog h2{margin:0;font-size:19px}.rail-title span{color:var(--muted);font-size:11px}.progressline{display:flex;gap:9px;align-items:baseline;margin-top:12px}.progressline b{font-size:30px;line-height:1.35;letter-spacing:-.055em}.progressline small{color:var(--muted)}.meter{height:4px;background:#dfe5d9;margin:9px 0 18px}.meter>div{height:100%;background:var(--green);transition:width .2s}.map{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.map button{display:grid;place-items:center;padding:0;min-height:30px;font:12px var(--mono);color:#4b5c52;border:1px solid var(--line);border-radius:3px;background:#fffefa}.map button.ok,.legend .yes{background:#ddebdc;color:#235d44}.map button.wrong,.legend .no{background:#f3e1d6;color:#98442b}.map button[aria-current=true]{outline:2px solid var(--ink);outline-offset:0;font-weight:bold}.legend{display:flex;flex-wrap:wrap;gap:9px;color:var(--muted);font-size:11px;margin:13px 0 20px}.legend span{display:inline-flex;align-items:center;gap:4px}.legend i{display:grid;place-items:center;width:13px;height:13px;font:normal 10px var(--mono);border:1px solid var(--line);border-radius:2px}.rail-tools{border-top:1px solid var(--line);padding-top:13px;flex-wrap:wrap}.rail-tools button{border:0;background:transparent;padding:4px 0;color:var(--green);font-weight:700;font-size:13px}.rail-tools button:disabled{color:#727c70}.small{margin:10px 0 0}.summary h2{font-size:25px;margin:8px 0}.summary .big{font:700 48px var(--mono);color:var(--green);margin:12px 0 2px}.statslist{margin:16px 0 20px;padding:0;list-style:none}.statslist li{display:flex;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}.statslist span:last-child{font-family:var(--mono);white-space:nowrap}.result-actions{display:flex;gap:8px;flex-wrap:wrap}footer{display:flex;justify-content:space-between;gap:15px;margin:22px 0 16px;padding-top:11px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}dialog{background:var(--white);color:var(--ink);max-width:min(390px,90vw);border:1px solid var(--line);border-radius:6px;padding:20px}dialog::backdrop{background:#11252273}.prompt h2{color:var(--ink);font:700 clamp(21px,2.1vw,25px)/1.35 var(--serif)}.options:disabled .option{cursor:default}
 @media(max-width:850px){.wrap{padding:0 20px}.work{grid-template-columns:minmax(0,1fr) 235px;gap:14px}.rail{padding:16px 12px}.sheet{padding:20px}.packs a{gap:8px}.map{gap:4px}}
-@media(max-width:680px){.wrap{padding:0 14px}.bar{min-height:48px}.mast-text{display:none}.hero-inner{min-height:112px}.hero h1{font-size:30px}.hero p{font-size:18px}#bridge{width:47%;opacity:.74}.packs{margin:13px 0;gap:0}.packs a{display:grid;grid-template-columns:1fr auto;align-content:center;min-height:66px;padding:8px 10px;gap:1px 4px}.packs strong{font-size:13px;grid-row:2;grid-column:1/-1}.part,.count{font-size:10px}.count{grid-column:2;grid-row:1}.work{grid-template-columns:1fr}.sheet,.rail{padding:17px 14px}.prompt h2{font-size:21px}.topic{font-size:11px}.prompt .english{font-size:16px}.option{padding:9px;gap:8px}.rail{margin-top:0}.map{grid-template-columns:repeat(7,1fr)}.map button{min-height:34px}.flag{white-space:normal;min-width:1em}.rail-tools{justify-content:flex-start;gap:20px}.hero-inner>div{max-width:65%}footer{flex-wrap:wrap;gap:4px}}
+@media(max-width:680px){.wrap{padding:0 14px}.bar{min-height:48px}.mast-text{display:none}.hero-inner{min-height:112px}.hero h1{font-size:30px}.hero p{font-size:18px}#bridge{width:47%;opacity:.74}.packs{margin:13px 0;gap:0}.packs a{display:grid;grid-template-columns:1fr auto;align-content:center;min-height:66px;padding:8px 10px;gap:1px 4px}.packs strong{font-size:13px;grid-row:2;grid-column:1/-1}.part,.count{font-size:10px}.count{grid-column:2;grid-row:1}.work{grid-template-columns:1fr}.sheet,.rail{padding:17px 14px}.prompt h2{font-size:21px}.topic{font-size:11px}.prompt .english{font-size:16px}.option{padding:9px;gap:8px}.rail{margin-top:0}.map{grid-template-columns:repeat(7,1fr)}.map button{min-height:34px}.flag{white-space:normal;font-size:11px;flex:0 0 46px}.rail-tools{justify-content:flex-start;gap:20px}.hero-inner>div{max-width:65%}footer{flex-wrap:wrap;gap:4px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>CSE40419</b><span class="mast-text">课程练习</span></div><label class="language">题目语言 <select id="language" aria-label="题目语言"><option value="both">中英对照</option><option value="zh">仅中文</option><option value="en">English only</option></select></label></div></header>
+<header class="mast"><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>CSE40419</b><span class="mast-text">Revision practice</span></div></div></header>
 <main>
-<div class="hero"><div class="wrap hero-inner"><div><h1>工程师与社会</h1><p lang="en">Engineers in Society</p></div><canvas id="bridge" aria-hidden="true"></canvas></div></div>
+<div class="hero"><div class="wrap hero-inner"><div><h1>Engineers in Society</h1></div><canvas id="bridge" aria-hidden="true"></canvas></div></div>
 <div class="wrap">
-<nav class="packs" aria-label="选择练习卷"><a id="set0" href="#part-1"><span class="part">PART 1</span><strong>工程实务与社会</strong><span class="count">35 题</span></a><a id="set1" href="#part-2"><span class="part">PART 2</span><strong>工程法律与争议解决</strong><span class="count">35 题</span></a></nav>
+<nav class="packs" aria-label="Choose a question set"><a id="set0" href="#part-1"><span class="part">PART 1</span><strong>Engineering Practice and Society</strong><span class="count">35 Qs</span></a><a id="set1" href="#part-2"><span class="part">PART 2</span><strong>Engineering Law and Dispute Resolution</strong><span class="count">35 Qs</span></a></nav>
 <div class="work">
-<section class="sheet" aria-label="答题区"><div id="quiz"></div></section>
-<aside class="rail" aria-label="本卷进度与导航">
-<div class="rail-title"><h2>答题卡</h2><span id="railMode"></span></div>
+<section class="sheet" aria-label="Questions"><div id="quiz"></div></section>
+<aside class="rail" aria-label="Set progress and navigation">
+<div class="rail-title"><h2>Question map</h2><span id="railMode"></span></div>
 <div class="progressline"><b id="progressNum"></b><small id="progressCaption"></small></div><div class="meter"><div id="meterFill"></div></div>
-<div id="map" class="map" role="group" aria-label="跳转至题目"></div>
-<div class="legend"><span><i class="open"></i>未答</span><span><i class="yes">✓</i>正确</span><span><i class="no">×</i>错误</span></div>
-<div class="rail-tools"><button id="reviewBtn" type="button"></button><button id="scoreBtn" type="button">本卷成绩 <span aria-hidden="true">↗</span></button></div>
+<div id="map" class="map" role="group" aria-label="Jump to a question"></div>
+<div class="legend"><span><i class="open"></i>Unanswered</span><span><i class="yes">✓</i>Correct</span><span><i class="no">×</i>Incorrect</span></div>
+<div class="rail-tools"><button id="reviewBtn" type="button"></button><button id="scoreBtn" type="button">Set score <span aria-hidden="true">↗</span></button></div>
 <p id="storageNote" class="small muted"></p>
 </aside></div>
 <footer><span>CSE40419</span><span id="sourceName"></span></footer>
 </div></main>
-<dialog id="resetDialog"><h2>重新练习本卷？</h2><p>本卷答题记录将清空。另一套练习的进度会保留。</p><div class="dialog-actions"><button id="cancelReset" class="light">取消</button><button id="confirmReset" class="primary">重新开始</button></div></dialog>
+<dialog id="resetDialog"><h2>Restart this set?</h2><p>This clears your answers for this set.</p><div class="dialog-actions"><button id="cancelReset" class="light">Cancel</button><button id="confirmReset" class="primary">Restart</button></div></dialog>
 <script id="question-data" type="application/json">
 [
   [
@@ -2115,9 +2115,6 @@ function loadPart(p) {
 }
 const states = [loadPart(0),loadPart(1)];
 let part = 0;
-let language = read("cse40419.quiz.language");
-if (!["both","zh","en"].includes(language)) language = "both";
-el("language").value = language;
 const state = () => states[part];
 const bank = () => banks[part];
 const reviewing = () => ["review","reviewScore"].includes(state().mode);
@@ -2160,52 +2157,72 @@ function renderRail() {
   const group = ids(), answers = active().answers, n = tally(group,answers);
   el("railMode").textContent = reviewing() ? "RETRY" : "PART 0" + (part+1);
   el("progressNum").textContent = n.done+" / "+group.length;
-  el("progressCaption").textContent = "已作答";
+  el("progressCaption").textContent = "answered";
   el("meterFill").style.width = (n.done/group.length*100)+"%";
   el("map").innerHTML = group.map((id,i) => {
     const mark = !optionIndex(answers[id]) ? "" : answers[id] === bank()[id].key ? "ok" : "wrong";
-    const label = mark === "ok" ? "正确" : mark === "wrong" ? "错误" : "未作答";
-    return '<button type="button" class="'+mark+'" data-index="'+i+'" aria-label="本卷第 '+(id+1)+' 题，'+label+'" aria-current="'+(!summary() && i === active().at)+'">'+String(id+1).padStart(2,"0")+"</button>";
+    const label = mark === "ok" ? "correct" : mark === "wrong" ? "incorrect" : "unanswered";
+    return '<button type="button" class="'+mark+'" data-index="'+i+'" aria-label="Question '+(id+1)+', '+label+'" aria-current="'+(!summary() && i === active().at)+'">'+String(id+1).padStart(2,"0")+"</button>";
   }).join("");
   const wrong = wrongIds().length, reviewBtn = el("reviewBtn");
-  reviewBtn.textContent = reviewing() ? "返回本卷练习" : "错题重练 (" + wrong + ")";
+  reviewBtn.textContent = reviewing() ? "Back to set" : "Retry mistakes (" + wrong + ")";
   reviewBtn.disabled = !reviewing() && !wrong;
-  el("scoreBtn").textContent = reviewing() ? "重练成绩 ↗" : "本卷成绩 ↗";
-  el("storageNote").textContent = writable ? "进度自动保存在当前浏览器。" : "浏览器存储不可用，本次答题仍可继续。";
+  el("scoreBtn").textContent = reviewing() ? "Retry score ↗" : "Set score ↗";
+  el("storageNote").textContent = writable ? "Progress is saved in this browser." : "Storage is unavailable. You can still complete this session.";
 }
-function pair(zh,en) {
-  if (zh === en) return '<span>'+esc(zh)+'</span>';
-  return '<span class="zh local-zh">'+esc(zh)+'</span><span class="english local-en" lang="en">'+esc(en)+'</span>';
+function englishTopic(topic) {
+  return topic.split(" / ").at(-1);
+}
+function translation(text) {
+  return '<span class="translation" lang="zh-Hans">' + esc(text) + '</span>';
 }
 function question() {
-  const a = active(), group = ids(), idx = a.at, id = group[idx], q = bank()[id];
-  const answer = a.answers[id], locked = optionIndex(answer), right = answer === q.key;
-  const head = language === "en" ? '<h2 id="questionTitle" tabindex="-1" class="en-heading" lang="en">'+esc(q.en)+'</h2>' : '<h2 id="questionTitle" tabindex="-1">'+esc(q.zh)+'</h2><p class="english local-en" lang="en">'+esc(q.en)+'</p>';
-  const opts = q.choices.map(([zh,en],k) => {
-    const style = locked && k === q.key ? "correct" : locked && k === answer ? "incorrect" : "";
-    const flag = style === "correct" ? "✓ 正解" : style === "incorrect" ? "× 误选" : "";
-    return '<label class="option '+style+'"><input class="sr" type="radio" name="answer" value="'+k+'" '+(locked?'disabled ':'')+(k===answer?'checked':'')+'><span class="letter" aria-hidden="true">'+letters[k]+'</span><span>'+pair(zh,en)+'</span>'+(flag?'<span class="flag">'+flag+'</span>':'')+'</label>';
+  const session = active(), group = ids(), index = session.at;
+  const id = group[index], q = bank()[id], answer = session.answers[id];
+  const answered = optionIndex(answer), right = answer === q.key;
+  const options = q.choices.map(([zh, en], k) => {
+    const mark = !answered ? "" : k === q.key ? "correct" : k === answer ? "incorrect" : "";
+    const flag = mark === "correct" ? "✓ Correct" : mark === "incorrect" ? "× Your pick" : "";
+    const gloss = answered && zh !== en ? translation(zh) : "";
+    return '<button type="button" class="option ' + mark + '" data-answer="' + k + '"' + (answered ? ' disabled' : '') + '>' +
+      '<span class="letter">' + letters[k] + '</span><span>' + esc(en) + gloss + '</span>' +
+      (flag ? '<span class="flag">' + flag + '</span>' : '') + '</button>';
   }).join("");
-  let feedback = "";
-  if (locked) feedback = '<div class="feedback '+(right?"":"bad")+'" id="feedback" role="status" tabindex="-1"><b>'+(right?"回答正确":"回答错误")+' · 正确答案 '+letters[q.key]+'</b><p class="local-zh">'+esc(q.explain[0])+'</p><p class="english local-en" lang="en">'+esc(q.explain[1])+'</p><span class="source">讲义出处 / Source　Part '+(part+1)+', pp. '+esc(q.pages)+'</span></div>';
-  const allDone = tally(group,a.answers).done === group.length;
-  const last = idx === group.length-1;
-  const label = locked ? (last ? (allDone?"查看成绩":"继续未答题")+" →" : "下一题 →") : "提交答案";
-  el("quiz").innerHTML = '<div class="topline"><span class="pos">'+(reviewing()?"错题重练　":"")+'Q '+String(id+1).padStart(2,"0")+' / 35</span><span class="topic">'+esc(q.topic)+'</span></div><div class="prompt">'+head+'</div><fieldset class="options"><legend class="sr">单选答案 / Choose one answer</legend>'+opts+'</fieldset>'+feedback+'<div class="question-actions"><button class="light" id="prev" '+(idx===0?"disabled":"")+'>← 上一题</button><button class="primary" id="submit" '+(locked?"":"disabled")+'>'+label+'</button></div>';
-  el("prev").onclick = () => navigate(idx-1);
-  const next = el("submit");
-  if (locked) {
-    next.onclick = () => last ? (allDone ? showScore() : navigate(group.findIndex(i=>!optionIndex(a.answers[i])))) : navigate(idx+1);
-  } else {
-    el("quiz").querySelector("fieldset").onchange = () => { next.disabled = false; };
-    next.onclick = () => {
-      const checked = el("quiz").querySelector("input:checked");
-      if (!checked) return;
-      a.answers[id] = Number(checked.value); save(); render();
-      const fb = el("feedback"); fb.focus({preventScroll:true});
-      if (fb.getBoundingClientRect().bottom > window.innerHeight) fb.scrollIntoView({block:"nearest"});
+  const feedback = answered ?
+    '<div class="feedback ' + (right ? '' : 'bad') + '" id="feedback" lang="zh-Hans" role="status" tabindex="-1"><b>' +
+    (right ? '回答正确' : '回答错误') + ' · 正确答案 ' + letters[q.key] + '</b><p>' + esc(q.explain[0]) +
+    '</p><span class="source">讲义出处　Part ' + (part+1) + ', pp. ' + esc(q.pages) + '</span></div>' : '';
+  const last = index === group.length - 1;
+  const firstUnanswered = group.findIndex(i => !optionIndex(session.answers[i]));
+  const nextLabel = !last ? "Next question →" : firstUnanswered < 0 ? "View score →" : "Continue practice →";
+  el("quiz").innerHTML =
+    '<div class="topline"><span class="pos">' + (reviewing() ? "RETRY · " : "") + 'Q ' + String(id+1).padStart(2,"0") +
+    ' / 35</span><span class="topic">' + esc(englishTopic(q.topic)) + '</span></div>' +
+    '<div class="prompt"><h2 id="questionTitle" tabindex="-1">' + esc(q.en) + '</h2>' +
+    (answered ? translation(q.zh) : '') + '</div>' +
+    (answered ? '' : '<p class="answer-hint">Choose one answer to see the Chinese explanation.</p>') +
+    '<fieldset class="options"><legend class="sr">Choose one answer</legend>' + options + '</fieldset>' + feedback +
+    '<div class="question-actions"><button class="light" id="prev"' + (index === 0 ? ' disabled' : '') + '>← Previous</button>' +
+    (answered ? '<button class="primary" id="next">' + nextLabel + '</button>' : '') + '</div>';
+  el("prev").onclick = () => navigate(index-1);
+  if (answered) {
+    el("next").onclick = () => {
+      if (!last) navigate(index+1);
+      else if (firstUnanswered >= 0) navigate(firstUnanswered);
+      else showScore();
     };
+    return;
   }
+  el("quiz").querySelector("fieldset").onclick = event => {
+    const choice = event.target.closest("button[data-answer]");
+    if (!choice || optionIndex(session.answers[id])) return;
+    session.answers[id] = Number(choice.dataset.answer);
+    save();
+    render();
+    const feedbackEl = el("feedback");
+    feedbackEl.focus({preventScroll:true});
+    if (feedbackEl.getBoundingClientRect().bottom > window.innerHeight) feedbackEl.scrollIntoView({block:"nearest"});
+  };
 }
 function results() {
   const group = ids(), a = active(), n = tally(group,a.answers);
@@ -2213,16 +2230,15 @@ function results() {
   const rows = topics.map(topic => {
     const relevant = group.filter(id=>bank()[id].topic===topic);
     const t = tally(relevant,a.answers);
-    return '<li><span>'+esc(topic)+'</span><span>'+t.right+' / '+relevant.length+'</span></li>';
+    return '<li><span>'+esc(englishTopic(topic))+'</span><span>'+t.right+' / '+relevant.length+'</span></li>';
   }).join("");
   const missing = group.length-n.done;
-  el("quiz").innerHTML = '<div class="summary"><div class="pos">PART 0'+(part+1)+'</div><h2 id="questionTitle" tabindex="-1">'+(reviewing()?"错题重练成绩":"本卷成绩")+'</h2><p class="big">'+n.right+' / '+group.length+'</p><p>答对 '+n.right+' 题　答错 '+(n.done-n.right)+' 题　未答 '+missing+' 题</p><h3>各主题得分</h3><ul class="statslist">'+rows+'</ul><div class="result-actions"><button class="primary" id="continue">'+(missing?"继续未答题":"查看作答")+'</button>'+(wrongIds().length?'<button class="light" id="retry">重练错题 ('+wrongIds().length+')</button>':'')+(!reviewing()?'<button class="light" id="reset">重做本卷</button>':'')+'</div></div>';
+  el("quiz").innerHTML = '<div class="summary"><div class="pos">PART 0'+(part+1)+'</div><h2 id="questionTitle" tabindex="-1">'+(reviewing()?"Retry score":"Set score")+'</h2><p class="big">'+n.right+' / '+group.length+'</p><p>'+n.right+' correct · '+(n.done-n.right)+' incorrect · '+missing+' unanswered</p><h3>Score by topic</h3><ul class="statslist">'+rows+'</ul><div class="result-actions"><button class="primary" id="continue">'+(missing?"Continue practice":"Review answers")+'</button>'+(wrongIds().length?'<button class="light" id="retry">Retry mistakes ('+wrongIds().length+')</button>':'')+(!reviewing()?'<button class="light" id="reset">Restart set</button>':'')+'</div></div>';
   el("continue").onclick = () => navigate(missing ? group.findIndex(id=>!optionIndex(a.answers[id])) : 0);
   if (el("retry")) el("retry").onclick = startReview;
   if (el("reset")) el("reset").onclick = () => el("resetDialog").showModal();
 }
 function render() {
-  document.body.dataset.lang = language;
   for (let p=0;p<2;p++) el("set"+p).setAttribute("aria-current",String(p===part));
   el("sourceName").textContent = filenames[part];
   summary() ? results() : question();
@@ -2235,7 +2251,6 @@ function followHash() {
 el("map").onclick = event => {
   const b = event.target.closest("button[data-index]"); if (b) navigate(Number(b.dataset.index));
 };
-el("language").onchange = event => { language = event.target.value; write("cse40419.quiz.language",language); render(); };
 el("reviewBtn").onclick = () => reviewing() ? goMain() : startReview();
 el("scoreBtn").onclick = showScore;
 el("cancelReset").onclick = () => el("resetDialog").close();
